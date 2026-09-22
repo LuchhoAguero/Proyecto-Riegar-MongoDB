@@ -1,0 +1,94 @@
+[
+  {
+    "usuario_id": "USR001",
+    "nombre": "Jose",
+    "apellido": "Aguero",
+    "email": "jose@gmail.com",
+    "rol": "propietario",
+    "activo": true,
+    "fincas_asignadas": ["FIN001"]
+  },
+  {
+    "usuario_id": "USR002",
+    "nombre": "Carlos",
+    "apellido": "Lopez",
+    "email": "carlos@gmail.com",
+    "rol": "propietario",
+    "activo": true,
+    "fincas_asignadas": ["FIN002"]
+  },
+  {
+    "usuario_id": "USR003",
+    "nombre": "Maria",
+    "apellido": "Fernandez",
+    "email": "maria@gmail.com",
+    "rol": "propietario",
+    "activo": true,
+    "fincas_asignadas": ["FIN003"]
+  },
+  {
+    "usuario_id": "USR004",
+    "nombre": "Miguel",
+    "apellido": "Torres",
+    "email": "miguel@gmail.com",
+    "rol": "propietario",
+    "activo": true,
+    "fincas_asignadas": ["FIN004"]
+  },
+  {
+    "usuario_id": "USR005",
+    "nombre": "Antonio",
+    "apellido": "Morales",
+    "email": "antonio@gmail.com",
+    "rol": "propietario",
+    "activo": true,
+    "fincas_asignadas": ["FIN005"]
+  },
+  {
+    "usuario_id": "USR006",
+    "nombre": "Laura",
+    "apellido": "Gomez",
+    "email": "laura@gmail.com",
+    "rol": "propietario",
+    "activo": true,
+    "fincas_asignadas": ["FIN006"]
+  },
+  {
+    "usuario_id": "USR007",
+    "nombre": "Roberto",
+    "apellido": "Perez",
+    "email": "roberto@gmail.com",
+    "rol": "propietario",
+    "activo": false,
+    "fincas_asignadas": ["FIN007"]
+  },
+  {
+    "usuario_id": "USR008",
+    "nombre": "Lucia",
+    "apellido": "Garcia",
+    "email": "lucia@gmail.com",
+    "rol": "propietario",
+    "activo": true,
+    "fincas_asignadas": ["FIN008"]
+  },
+  {
+    "usuario_id": "USR009",
+    "nombre": "Martin",
+    "apellido": "Sosa",
+    "email": "martin@riegar.com",
+    "rol": "tecnico",
+    "activo": true,
+    "fincas_asignadas": ["FIN001", "FIN003", "FIN005"],
+    "permisos": ["lectura", "calculos_hidraulicos"]
+  },
+  {
+    "usuario_id": "USR010",
+    "nombre": "Ana",
+    "apellido": "Martinez",
+    "email": "ana@riegar.com",
+    "rol": "administrador",
+    "activo": true,
+    "fincas_asignadas": ["FIN001", "FIN002", "FIN003", "FIN004", "FIN005"],
+    "permisos": ["lectura", "escritura", "administracion"]
+  }
+]

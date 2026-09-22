@@ -1,0 +1,278 @@
+[
+  {
+    "finca_id": "FIN001",
+    "nombre_finca": "Finca Aguero",
+    "ubicacion": {
+      "direccion": "Irrazabal 450",
+      "localidad": "San Martin",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Jose Aguero",
+      "telefono": "2634000001"
+    },
+    "superficie_hectareas": 12.5,
+    "estado": "activa",
+    "cultivos": ["vid", "olivo"],
+    "cantidad_riegos": 8,
+    "calculos_hidraulicos": [
+      {
+        "sector": "Norte",
+        "caudal_l_min": 320,
+        "presion_bar": 2.5
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN002",
+    "nombre_finca": "Los Alamos",
+    "ubicacion": {
+      "direccion": "Ruta Provincial 50 km 1032",
+      "localidad": "Palmira",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Carlos Lopez",
+      "telefono": "2634000002"
+    },
+    "superficie_hectareas": 24,
+    "estado": "activa",
+    "cultivos": ["vid"],
+    "cantidad_riegos": 14,
+    "calculos_hidraulicos": [
+      {
+        "sector": "Este",
+        "caudal_l_min": 410,
+        "presion_bar": 2.8
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN003",
+    "nombre_finca": "El Porvenir",
+    "ubicacion": {
+      "direccion": "Carril Norte 1240",
+      "localidad": "Junin",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Maria Fernandez",
+      "telefono": "2634000003"
+    },
+    "superficie_hectareas": 18.7,
+    "estado": "activa",
+    "cultivos": ["durazno", "ciruela"],
+    "cantidad_riegos": 11,
+    "pozo": {
+      "profundidad_metros": 85,
+      "diametro_pulgadas": 8
+    },
+    "calculos_hidraulicos": [
+      {
+        "sector": "Sur",
+        "caudal_l_min": 280,
+        "presion_bar": 2.1
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN004",
+    "nombre_finca": "Santa Rosa",
+    "ubicacion": {
+      "direccion": "Carril Chimbas 750",
+      "localidad": "San Martin",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Miguel Torres"
+    },
+    "superficie_hectareas": 9.8,
+    "estado": "mantenimiento",
+    "cultivos": ["olivo"],
+    "cantidad_riegos": 6,
+    "calculos_hidraulicos": [
+      {
+        "sector": "Principal",
+        "caudal_l_min": 210,
+        "presion_bar": 1.9
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN005",
+    "nombre_finca": "Don Antonio",
+    "ubicacion": {
+      "direccion": "Ruta 60 km 8",
+      "localidad": "Junin",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Antonio Morales",
+      "telefono": "2634000005"
+    },
+    "superficie_hectareas": 31.2,
+    "estado": "activa",
+    "cultivos": ["vid", "olivo", "durazno"],
+    "cantidad_riegos": 18,
+    "observaciones": "Posee tres sectores independientes de riego.",
+    "calculos_hidraulicos": [
+      {
+        "sector": "Norte",
+        "caudal_l_min": 450,
+        "presion_bar": 3.1
+      },
+      {
+        "sector": "Sur",
+        "caudal_l_min": 380,
+        "presion_bar": 2.7
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN006",
+    "nombre_finca": "La Esperanza",
+    "ubicacion": {
+      "direccion": "Carril Montecaseros 2190",
+      "localidad": "San Martin",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Laura Gomez",
+      "telefono": "2634000006"
+    },
+    "superficie_hectareas": 15,
+    "estado": "activa",
+    "cultivos": ["vid"],
+    "cantidad_riegos": 9,
+    "calculos_hidraulicos": [
+      {
+        "sector": "Central",
+        "caudal_l_min": 350,
+        "presion_bar": 2.6
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN007",
+    "nombre_finca": "El Molino",
+    "ubicacion": {
+      "direccion": "Calle Martinez 980",
+      "localidad": "Rivadavia",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Roberto Perez",
+      "telefono": "2634000007"
+    },
+    "superficie_hectareas": 22.4,
+    "estado": "inactiva",
+    "cultivos": ["olivo", "almendro"],
+    "cantidad_riegos": 5,
+    "calculos_hidraulicos": [
+      {
+        "sector": "Oeste",
+        "caudal_l_min": 295,
+        "presion_bar": 2.2
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN008",
+    "nombre_finca": "Las Acacias",
+    "ubicacion": {
+      "direccion": "Carril Barriales 1350",
+      "localidad": "Junin",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Lucia Garcia",
+      "telefono": "2634000008"
+    },
+    "superficie_hectareas": 27.6,
+    "estado": "activa",
+    "cultivos": ["vid", "olivo"],
+    "cantidad_riegos": 16,
+    "sistema_riego": {
+      "tipo": "goteo",
+      "automatizado": true
+    },
+    "calculos_hidraulicos": [
+      {
+        "sector": "Norte",
+        "caudal_l_min": 390,
+        "presion_bar": 2.9
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN009",
+    "nombre_finca": "San Jose",
+    "ubicacion": {
+      "direccion": "Carril Buen Orden 450",
+      "localidad": "San Martin",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Federico Ruiz",
+      "telefono": "2634000009"
+    },
+    "superficie_hectareas": 11.3,
+    "estado": "activa",
+    "cultivos": ["durazno"],
+    "cantidad_riegos": 7,
+    "calculos_hidraulicos": [
+      {
+        "sector": "General",
+        "caudal_l_min": 240,
+        "presion_bar": 2
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN010",
+    "nombre_finca": "La Primavera",
+    "ubicacion": {
+      "direccion": "Ruta 7 km 1005",
+      "localidad": "San Martin",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Sofia Diaz",
+      "telefono": "2634000010"
+    },
+    "superficie_hectareas": 35.1,
+    "estado": "activa",
+    "cultivos": ["vid", "olivo"],
+    "cantidad_riegos": 21,
+    "calculos_hidraulicos": [
+      {
+        "sector": "Norte",
+        "caudal_l_min": 520,
+        "presion_bar": 3.3
+      },
+      {
+        "sector": "Sur",
+        "caudal_l_min": 470,
+        "presion_bar": 3
+      }
+    ]
+  },
+  {
+    "finca_id": "FIN011",
+    "nombre_finca": "Registro temporal",
+    "ubicacion": {
+      "direccion": "Direccion de prueba",
+      "localidad": "San Martin",
+      "provincia": "Mendoza"
+    },
+    "propietario": {
+      "nombre": "Usuario de prueba"
+    },
+    "superficie_hectareas": 1,
+    "estado": "prueba",
+    "cultivos": [],
+    "cantidad_riegos": 0,
+    "registro_prueba": true,
+    "calculos_hidraulicos": []
+  }
+]
