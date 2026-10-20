@@ -1,0 +1,12 @@
+{"time":"2026-10-19T22:08:37.227Z","event":"seguridad_verificada","test":"lectura_anonima_27117","code":13,"passed":true}
+{"time":"2026-10-19T22:08:37.228Z","event":"seguridad_verificada","test":"escritura_anonima_27117","code":13,"passed":true}
+{"time":"2026-10-19T22:08:37.228Z","event":"seguridad_verificada","test":"lectura_anonima_27118","code":13,"passed":true}
+{"time":"2026-10-19T22:08:37.228Z","event":"seguridad_verificada","test":"escritura_anonima_27118","code":13,"passed":true}
+{"time":"2026-10-19T22:08:37.228Z","event":"seguridad_verificada","test":"aplicacion_lectura_escritura_riegar_db","passed":true}
+{"time":"2026-10-19T22:08:37.228Z","event":"seguridad_verificada","test":"aplicacion_lectura_admin","code":13,"passed":true}
+{"time":"2026-10-19T22:08:37.228Z","event":"seguridad_verificada","test":"aplicacion_escritura_otra_base","code":13,"passed":true}
+{"time":"2026-10-19T22:08:37.228Z","event":"seguridad_verificada","test":"aplicacion_administracion_usuarios","code":13,"passed":true}
+{"time":"2026-10-19T22:08:37.228Z","event":"seguridad_verificada","test":"rol_exclusivo_readWrite_riegar_db","roles":[{"role":"readWrite","db":"riegar_db"}],"passed":true}
+{"time":"2026-10-19T22:08:37.228Z","event":"seguridad_verificada","test":"contrasena_incorrecta_rechazada","code":18,"passed":true}
+{"time":"2026-10-19T22:08:37.229Z","event":"seguridad_verificada","test":"configuracion_efectiva_27117","passed":true}
+{"time":"2026-10-19T22:08:37.229Z","event":"seguridad_verificada","test":"configuracion_efectiva_27118","passed":true}

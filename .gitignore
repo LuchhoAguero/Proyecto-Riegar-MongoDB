@@ -1,0 +1,4 @@
+# Datos, claves, configuraciones con rutas locales y credenciales del laboratorio.
+.local/
+*.env
+node_modules/

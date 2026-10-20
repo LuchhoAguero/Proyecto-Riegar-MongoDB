@@ -1,0 +1,30 @@
+{
+  "time": "2026-10-19T22:13:13.150Z",
+  "lab": [
+    {
+      "name": "localhost:27117",
+      "state": "PRIMARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27118",
+      "state": "SECONDARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27119",
+      "state": "ARBITER",
+      "health": 1
+    }
+  ],
+  "original27017": {
+    "collections": [
+      "fincas",
+      "usuarios"
+    ],
+    "fincas": 10,
+    "usuarios": 10,
+    "FIN002_cantidad_riegos": 15
+  },
+  "labRestartVerified": true
+}

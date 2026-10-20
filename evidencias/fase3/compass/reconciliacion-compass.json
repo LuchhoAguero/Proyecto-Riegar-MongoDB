@@ -1,0 +1,14 @@
+{
+  "run": "6ad75d75190f137183924a73",
+  "primarioAntes": "localhost:27117",
+  "primarioAhora": "localhost:27118",
+  "confirmadosPorEscritor": 84,
+  "persistidosConsultaActualCompass": 84,
+  "secundarioVerificadoExternamente": 84,
+  "confirmadosDuranteCaida": 36,
+  "interrupcionesReconciliadas": 4,
+  "escenariosACIDAprobados": 2,
+  "accesoAnonimoCompass": "RECHAZADO",
+  "original27017Conservado": true,
+  "resultado": "PASS"
+}

@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-10-20T12:18:36.313Z",
+  "autenticados": [
+    {
+      "user": "riegar_app",
+      "db": "riegar_db"
+    }
+  ],
+  "pruebas": [
+    {
+      "prueba": "lectura autorizada en riegar_db",
+      "resultado": "PASS"
+    },
+    {
+      "prueba": "lectura de admin.system.users",
+      "codigo": 13,
+      "resultado": "PASS"
+    },
+    {
+      "prueba": "escritura fuera de riegar_db",
+      "codigo": 13,
+      "resultado": "PASS"
+    },
+    {
+      "prueba": "administracion de usuarios",
+      "codigo": 13,
+      "resultado": "PASS"
+    }
+  ]
+}

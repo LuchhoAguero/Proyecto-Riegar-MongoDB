@@ -1,0 +1,20 @@
+{
+  "publicFilesScanned": 88,
+  "relativeLinksVerified": 101,
+  "privateFilesExcluded": true,
+  "actualSecretsAbsent": true,
+  "deliveryDeadlineAbsent": true,
+  "screenshotsVerified": 10,
+  "failoverConfirmedAndPersisted": 90,
+  "transactionScenariosPassed": 2,
+  "securityChecksPassed": 12,
+  "labRestartVerified": true,
+  "gitDiffCheck": "PASS",
+  "compassScreenshotsVerified": 10,
+  "compassConfirmedInBothNodes": 84,
+  "compassWritesDuringOutage": 36,
+  "phase2AndCompassFilesUnchanged": true,
+  "oldViewerAssetsAbsent": true,
+  "commitCreated": false,
+  "pushedToGitHub": false
+}

@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-10-20T12:32:00.123Z",
+  "run": "6ad75d75190f137183924a73",
+  "primarioOriginal": "localhost:27117",
+  "nuevoPrimario": "localhost:27118",
+  "caida": "2026-10-20T12:24:24.5301403Z",
+  "reinicio": "2026-10-20T12:24:59.9139689Z",
+  "confirmados": 84,
+  "persistidosPrimario": 84,
+  "persistidosSecundario": 84,
+  "interrumpidos": 4,
+  "reconciliados": [
+    {
+      "id": "6ad75d75190f137183924a73:7",
+      "persistido": false
+    },
+    {
+      "id": "6ad75d75190f137183924a73:8",
+      "persistido": false
+    },
+    {
+      "id": "6ad75d75190f137183924a73:9",
+      "persistido": false
+    },
+    {
+      "id": "6ad75d75190f137183924a73:10",
+      "persistido": false
+    }
+  ],
+  "confirmadosDuranteCaida": 36,
+  "escenariosACIDAprobados": 2,
+  "pruebasPermisosAprobadas": 4,
+  "accesoAnonimoCompass": "RECHAZADO",
+  "codigoConsultaAnonimaMotor": 13,
+  "original27017Conservado": true,
+  "estadoFinal": [
+    {
+      "name": "localhost:27117",
+      "state": "SECONDARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27118",
+      "state": "PRIMARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27119",
+      "state": "ARBITER",
+      "health": 1
+    }
+  ],
+  "resultado": "PASS"
+}

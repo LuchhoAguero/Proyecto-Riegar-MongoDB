@@ -1,0 +1,2 @@
+{"time":"2026-10-19T22:08:36.598Z","event":"transaccion_verificada","scenario":"exito","operation":"6ad694e46f31125d71db4335","outcome":"commitTransaction","counterBefore":15,"counterAfter":16,"recordsBefore":1,"recordsAfter":2,"documentUnchanged":false,"passed":true}
+{"time":"2026-10-19T22:08:36.612Z","event":"transaccion_verificada","scenario":"fallo_provocado","operation":"6ad694e46f31125d71db4336","outcome":"abortTransaction","counterBefore":16,"counterAfter":16,"recordsBefore":2,"recordsAfter":2,"documentUnchanged":true,"passed":true}

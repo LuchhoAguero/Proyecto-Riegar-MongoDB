@@ -1,0 +1,55 @@
+{
+  "origen": "Capturas directas de la ventana de MongoDB Compass, sin retoques",
+  "archivos": [
+    {
+      "archivo": "01-replica-set-inicial.jpg",
+      "sha256": "2a88e8f15acdd825b2f060a943b31665a47d07335334c71bd4afc9266c324421",
+      "bytes": 101408
+    },
+    {
+      "archivo": "02a-failover-interrupcion.jpg",
+      "sha256": "f5d7e31638cfd1d6d89858e09760006e1a89f3305b30c6cb3d8df8815d099c6b",
+      "bytes": 139355
+    },
+    {
+      "archivo": "02b-failover-nuevo-primario.jpg",
+      "sha256": "5bc8619664c9ad3d67d6be448150494229c7f553cf022839a487f4e3adf85fe8",
+      "bytes": 142678
+    },
+    {
+      "archivo": "03-transaccion-commit.jpg",
+      "sha256": "fcd8dac907d579f4711ab36a5a3d64da01af738757976aed2157aca28254cfd6",
+      "bytes": 83821
+    },
+    {
+      "archivo": "04-transaccion-rollback.jpg",
+      "sha256": "104e07e88ceb3936502550f904013cb4a4a766f1baa60ad2553a7e7a3a13fec5",
+      "bytes": 75115
+    },
+    {
+      "archivo": "05-seguridad-aplicacion.jpg",
+      "sha256": "ead7213c1c388132ea179c578c08320ed07530b1c0a249cccb11b164369db1dd",
+      "bytes": 71159
+    },
+    {
+      "archivo": "06-seguridad-anonimo.jpg",
+      "sha256": "bdb7ed4e61023a3d9453cf247a23b5543d2b54f8aa57fbc2e21b224aea7726cc",
+      "bytes": 55413
+    },
+    {
+      "archivo": "07-replica-set-recuperado.jpg",
+      "sha256": "46cd46766069a7d2bd7375d436d12b073127a3f1b71090b59eb1b05b92024ea4",
+      "bytes": 100353
+    },
+    {
+      "archivo": "08-voto-arbitro.jpg",
+      "sha256": "c23c9ec6f3c944df3533c6afb0b444f6b5a3316612f6db26559052dadc5b8b57",
+      "bytes": 128998
+    },
+    {
+      "archivo": "09-reconciliacion.jpg",
+      "sha256": "45e53bd45670b0d3b7f24144f532a5c843188d462d8b6dcf7b44be95678a0cf2",
+      "bytes": 98335
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+[
+  {
+    "fecha": "2026-10-20T12:24:21.826Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 1,
+    "id": "6ad75d75190f137183924a73:1",
+    "primario": "localhost:27117",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:22.348Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 2,
+    "id": "6ad75d75190f137183924a73:2",
+    "primario": "localhost:27117",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:22.865Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 3,
+    "id": "6ad75d75190f137183924a73:3",
+    "primario": "localhost:27117",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:23.396Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 4,
+    "id": "6ad75d75190f137183924a73:4",
+    "primario": "localhost:27117",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:23.927Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 5,
+    "id": "6ad75d75190f137183924a73:5",
+    "primario": "localhost:27117",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:24.444Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 6,
+    "id": "6ad75d75190f137183924a73:6",
+    "primario": "localhost:27117",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:24.959Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 7,
+    "id": "6ad75d75190f137183924a73:7",
+    "estado": "INTERRUMPIDO",
+    "codigo": null
+  },
+  {
+    "fecha": "2026-10-20T12:24:28.483Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 8,
+    "id": "6ad75d75190f137183924a73:8",
+    "estado": "INTERRUMPIDO",
+    "codigo": null
+  },
+  {
+    "fecha": "2026-10-20T12:24:32.010Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 9,
+    "id": "6ad75d75190f137183924a73:9",
+    "estado": "INTERRUMPIDO",
+    "codigo": null
+  },
+  {
+    "fecha": "2026-10-20T12:24:35.529Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 10,
+    "id": "6ad75d75190f137183924a73:10",
+    "estado": "INTERRUMPIDO",
+    "codigo": null
+  },
+  {
+    "fecha": "2026-10-20T12:24:39.057Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 11,
+    "id": "6ad75d75190f137183924a73:11",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:41.763Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 12,
+    "id": "6ad75d75190f137183924a73:12",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:42.295Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 13,
+    "id": "6ad75d75190f137183924a73:13",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:42.825Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 14,
+    "id": "6ad75d75190f137183924a73:14",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:43.339Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 15,
+    "id": "6ad75d75190f137183924a73:15",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:43.856Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 16,
+    "id": "6ad75d75190f137183924a73:16",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:44.383Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 17,
+    "id": "6ad75d75190f137183924a73:17",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:44.913Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 18,
+    "id": "6ad75d75190f137183924a73:18",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:45.428Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 19,
+    "id": "6ad75d75190f137183924a73:19",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:45.959Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 20,
+    "id": "6ad75d75190f137183924a73:20",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:46.485Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 21,
+    "id": "6ad75d75190f137183924a73:21",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:47.002Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 22,
+    "id": "6ad75d75190f137183924a73:22",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:47.535Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 23,
+    "id": "6ad75d75190f137183924a73:23",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:48.065Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 24,
+    "id": "6ad75d75190f137183924a73:24",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:48.577Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 25,
+    "id": "6ad75d75190f137183924a73:25",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:49.091Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 26,
+    "id": "6ad75d75190f137183924a73:26",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:49.607Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 27,
+    "id": "6ad75d75190f137183924a73:27",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:50.139Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 28,
+    "id": "6ad75d75190f137183924a73:28",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:50.667Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 29,
+    "id": "6ad75d75190f137183924a73:29",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:51.196Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 30,
+    "id": "6ad75d75190f137183924a73:30",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:51.725Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 31,
+    "id": "6ad75d75190f137183924a73:31",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:52.239Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 32,
+    "id": "6ad75d75190f137183924a73:32",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:52.751Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 33,
+    "id": "6ad75d75190f137183924a73:33",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:53.264Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 34,
+    "id": "6ad75d75190f137183924a73:34",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:53.788Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 35,
+    "id": "6ad75d75190f137183924a73:35",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:54.318Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 36,
+    "id": "6ad75d75190f137183924a73:36",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:54.848Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 37,
+    "id": "6ad75d75190f137183924a73:37",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:55.377Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 38,
+    "id": "6ad75d75190f137183924a73:38",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:55.894Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 39,
+    "id": "6ad75d75190f137183924a73:39",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:56.405Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 40,
+    "id": "6ad75d75190f137183924a73:40",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:56.932Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 41,
+    "id": "6ad75d75190f137183924a73:41",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:57.447Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 42,
+    "id": "6ad75d75190f137183924a73:42",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:57.977Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 43,
+    "id": "6ad75d75190f137183924a73:43",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:58.508Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 44,
+    "id": "6ad75d75190f137183924a73:44",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:59.023Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 45,
+    "id": "6ad75d75190f137183924a73:45",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:24:59.553Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 46,
+    "id": "6ad75d75190f137183924a73:46",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:00.070Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 47,
+    "id": "6ad75d75190f137183924a73:47",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:00.584Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 48,
+    "id": "6ad75d75190f137183924a73:48",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:01.099Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 49,
+    "id": "6ad75d75190f137183924a73:49",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:01.613Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 50,
+    "id": "6ad75d75190f137183924a73:50",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:02.127Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 51,
+    "id": "6ad75d75190f137183924a73:51",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:02.637Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 52,
+    "id": "6ad75d75190f137183924a73:52",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:03.153Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 53,
+    "id": "6ad75d75190f137183924a73:53",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:03.673Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 54,
+    "id": "6ad75d75190f137183924a73:54",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:04.196Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 55,
+    "id": "6ad75d75190f137183924a73:55",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:04.714Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 56,
+    "id": "6ad75d75190f137183924a73:56",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:05.226Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 57,
+    "id": "6ad75d75190f137183924a73:57",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:05.739Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 58,
+    "id": "6ad75d75190f137183924a73:58",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:06.270Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 59,
+    "id": "6ad75d75190f137183924a73:59",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:06.797Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 60,
+    "id": "6ad75d75190f137183924a73:60",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:07.308Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 61,
+    "id": "6ad75d75190f137183924a73:61",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:07.819Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 62,
+    "id": "6ad75d75190f137183924a73:62",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:08.346Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 63,
+    "id": "6ad75d75190f137183924a73:63",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:08.863Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 64,
+    "id": "6ad75d75190f137183924a73:64",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:09.375Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 65,
+    "id": "6ad75d75190f137183924a73:65",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:09.891Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 66,
+    "id": "6ad75d75190f137183924a73:66",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:10.421Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 67,
+    "id": "6ad75d75190f137183924a73:67",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:10.950Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 68,
+    "id": "6ad75d75190f137183924a73:68",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:11.481Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 69,
+    "id": "6ad75d75190f137183924a73:69",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:12.011Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 70,
+    "id": "6ad75d75190f137183924a73:70",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:12.524Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 71,
+    "id": "6ad75d75190f137183924a73:71",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:13.055Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 72,
+    "id": "6ad75d75190f137183924a73:72",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:13.568Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 73,
+    "id": "6ad75d75190f137183924a73:73",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:14.080Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 74,
+    "id": "6ad75d75190f137183924a73:74",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:14.591Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 75,
+    "id": "6ad75d75190f137183924a73:75",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:15.108Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 76,
+    "id": "6ad75d75190f137183924a73:76",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:15.636Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 77,
+    "id": "6ad75d75190f137183924a73:77",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:16.166Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 78,
+    "id": "6ad75d75190f137183924a73:78",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:16.695Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 79,
+    "id": "6ad75d75190f137183924a73:79",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:17.212Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 80,
+    "id": "6ad75d75190f137183924a73:80",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:17.736Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 81,
+    "id": "6ad75d75190f137183924a73:81",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:18.251Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 82,
+    "id": "6ad75d75190f137183924a73:82",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:18.780Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 83,
+    "id": "6ad75d75190f137183924a73:83",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:19.298Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 84,
+    "id": "6ad75d75190f137183924a73:84",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:19.826Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 85,
+    "id": "6ad75d75190f137183924a73:85",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:20.352Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 86,
+    "id": "6ad75d75190f137183924a73:86",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:20.867Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 87,
+    "id": "6ad75d75190f137183924a73:87",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  },
+  {
+    "fecha": "2026-10-20T12:25:21.386Z",
+    "run": "6ad75d75190f137183924a73",
+    "secuencia": 88,
+    "id": "6ad75d75190f137183924a73:88",
+    "primario": "localhost:27118",
+    "estado": "CONFIRMADO"
+  }
+]

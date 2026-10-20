@@ -1,0 +1,7 @@
+{
+  "fecha": "2026-10-20T12:19:42.679Z",
+  "origen": "Interfaz real de MongoDB Compass",
+  "conexion": "RiegAR Fase 3 - Sin autenticacion",
+  "resultado": "RECHAZADO",
+  "mensaje": "Command buildInfo requires authentication"
+}

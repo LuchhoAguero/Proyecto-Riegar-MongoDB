@@ -1,0 +1,8 @@
+{
+  "nodo": "localhost:27119",
+  "fecha": "2026-10-20T09:24:35.240-03:00",
+  "mensaje": "Responding to vote request",
+  "solicitud": "{ replSetRequestVotes: 1, setName: \"riegarRS\", dryRun: false, term: 7, candidateIndex: 1, configVersion: 1, configTerm: 6, lastWrittenOpTime: { ts: Timestamp(1792499064, 2), t: 6 }, lastAppliedOpTime: { ts: Timestamp(1792499064, 2), t: 6 } }",
+  "respuesta": "{ term: 7, voteGranted: true, reason: \"\" }",
+  "resultado": "VOTO EFECTIVO CONCEDIDO"
+}

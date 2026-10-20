@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-10-20T12:17:46.154Z",
+  "escenario": "EXITO",
+  "control": "commitTransaction()",
+  "usuario": "riegar_app",
+  "operacion": "6ad75bea190f137183924a6f",
+  "contadorAntes": 16,
+  "contadorDespues": 17,
+  "eventosAntes": 2,
+  "eventosDespues": 3,
+  "eventoExiste": true,
+  "documentoCompletoIntacto": null,
+  "resultado": "PASS"
+}

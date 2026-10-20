@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {
+      "port": 27117,
+      "bindIp": "127.0.0.1",
+      "authorization": "enabled",
+      "keyFileConfigured": true,
+      "replicaSet": "riegarRS"
+    },
+    {
+      "port": 27118,
+      "bindIp": "127.0.0.1",
+      "authorization": "enabled",
+      "keyFileConfigured": true,
+      "replicaSet": "riegarRS"
+    }
+  ],
+  "mongodb": "8.3.7",
+  "mongosh": "2.9.2",
+  "shellNode": "v24.18.0"
+}

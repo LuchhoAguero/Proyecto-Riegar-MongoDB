@@ -1,0 +1,1 @@
+{"time":"2026-10-20T12:31:59.539Z","event":"laboratorio_inicializado","fincas":10,"usuarios":10}

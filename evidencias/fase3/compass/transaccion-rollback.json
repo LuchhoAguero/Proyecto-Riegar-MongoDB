@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-10-20T12:18:14.836Z",
+  "escenario": "FALLO_PROVOCADO",
+  "control": "abortTransaction()",
+  "usuario": "riegar_app",
+  "operacion": "6ad75c06190f137183924a70",
+  "contadorAntes": 17,
+  "contadorDespues": 17,
+  "eventosAntes": 3,
+  "eventosDespues": 3,
+  "eventoExiste": false,
+  "documentoCompletoIntacto": true,
+  "resultado": "PASS"
+}

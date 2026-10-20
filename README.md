@@ -1,570 +1,226 @@
-# Proyecto Riegar - Implementación MongoDB
+# Proyecto RiegAR — Base de Datos 3
 
-## Descripción del proyecto
+Este repositorio reúne las fases del proyecto MongoDB. La Fase 2 conserva su
+modelo documental, sus datos y sus pruebas; la Fase 3 agrega un laboratorio
+independiente de resiliencia, transacciones y seguridad.
 
-Riegar es un sistema orientado a la gestión de fincas y al almacenamiento de información relacionada con sistemas de riego y cálculos hidráulicos.
+| Etapa | Documentación | Código y datos | Evidencias |
+| --- | --- | --- | --- |
+| Fase 2: modelo e implementación | [Reporte de Fase 2](docs/FASE2.md) | `scripts/fincas.json`, `scripts/usuarios.json`, `scripts/consultas.js` | Capturas originales en `evidencias/` |
+| Fase 3: laboratorio distribuido | [Guía de Fase 3](docs/FASE3.md) y [demostración en Compass](docs/COMPASS_FASE3.md) | [Scripts de Fase 3](scripts/fase3/), `scripts/laboratorio.ps1`, `infra/fase3/` | [Capturas directas y resultados de Compass](evidencias/fase3/compass/README.md) |
 
-En esta fase del proyecto se implementó físicamente el modelo de datos utilizando MongoDB. Se crearon las colecciones necesarias, se generó un dataset de prueba y se desarrollaron consultas MQL para resolver diferentes necesidades del sistema.
-
----
-
-## Tecnologías utilizadas
-
-- MongoDB
-- MongoDB Compass
-- Mongosh
-- JSON
-- Mongo Query Language (MQL)
-- Git y GitHub
+**Se continúa en este mismo repositorio de la Fase 2.** La base original de
+`localhost:27017` se conserva; el laboratorio usa 27117, 27118 y 27119.
+No es necesario crear otro repositorio ni volver a cargar el modelo original.
 
 ---
 
-## Base de datos
+# Fase 3 — Resiliencia, transacciones y securización
 
-La base de datos utilizada se denomina:
+## Arquitectura del laboratorio
 
-`riegar_db`
+Se implementó `riegarRS` con dos nodos con datos y un árbitro. Cada proceso tiene
+su propio almacenamiento y escucha exclusivamente en la interfaz local. Los
+roles primario/secundario pueden intercambiarse tras una elección.
 
-Se utilizaron las siguientes colecciones:
-
-- `fincas`
-- `usuarios`
-
-La colección `fincas` almacena información relacionada con cada establecimiento, incluyendo ubicación, propietario, superficie, cultivos y cálculos hidráulicos.
-
-La colección `usuarios` almacena los usuarios del sistema, sus roles y las fincas que tienen asignadas.
-
----
-
-## Dataset de prueba
-
-Para realizar las pruebas se crearon archivos JSON de datos iniciales dentro de la carpeta `scripts`.
-
-- `fincas.json`
-- `usuarios.json`
-
-La colección `fincas` fue cargada inicialmente con 11 documentos. Uno de ellos fue creado específicamente como registro temporal para demostrar posteriormente una operación de eliminación segura.
-
-Luego de ejecutar dicha eliminación quedaron 10 documentos correspondientes a las fincas del sistema.
-
-La colección `usuarios` contiene 10 documentos.
-
----
-
-## Flexibilidad del esquema
-
-MongoDB permite almacenar documentos con estructuras diferentes dentro de una misma colección.
-
-Esta característica se utilizó en la colección `fincas` para representar situaciones específicas del negocio.
-
-Algunos ejemplos son:
-
-- `FIN003` posee información adicional de un pozo mediante el objeto `pozo`.
-- `FIN005` incorpora el campo `observaciones` y posee más de un cálculo hidráulico.
-- `FIN008` incorpora información adicional mediante el objeto `sistema_riego`.
-- Algunos propietarios poseen información opcional, como el número de teléfono.
-- Los arreglos `cultivos` y `calculos_hidraulicos` pueden contener distinta cantidad de elementos según cada finca.
-
-De esta manera se evidencia la flexibilidad del modelo documental de MongoDB.
-
----
-
-# Pruebas de consultas MQL
-
-## Consulta 1 - Filtrado por coincidencia exacta
-
-### Código
-
-```javascript
-db.fincas.find({
-  estado: "activa"
-})
+```mermaid
+flowchart LR
+    C["Scripts RiegAR / Mongosh\nriegar_app"] -->|"SCRAM · replicaSet=riegarRS"| P["localhost:27117\nNodo con datos A"]
+    C -->|"selección automática del primario"| S["localhost:27118\nNodo con datos B"]
+    P <-->|"oplog · réplica de fincas, usuarios y riegos"| S
+    A["localhost:27119\nÁrbitro sin datos"] -. "votos" .-> P
+    A -. "votos" .-> S
 ```
 
-### Descripción
+El laboratorio se carga desde los JSON del repositorio, con 10 fincas y 10
+usuarios. La instancia previa de `localhost:27017` conserva sus datos y su
+configuración. Los tres nodos están en una misma computadora: se demuestra
+tolerancia a la caída de un proceso, no a la pérdida del equipo completo.
 
-Esta consulta permite obtener todas las fincas cuyo estado sea exactamente `activa`.
+## Ejecutar la demostración
 
-La consulta puede utilizarse para identificar rápidamente los establecimientos que actualmente se encuentran habilitados y operativos dentro del sistema.
+Requiere Windows, MongoDB y Mongosh disponibles en PATH. Desde esta carpeta:
 
-### Evidencia
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\laboratorio.ps1 -Accion Todo
+```
 
-![Consulta por coincidencia exacta](evidencias/consulta-01.png)
+El comando prepara configuraciones, inicia nodos, crea cuentas, carga semillas y
+ejecuta las pruebas. No requiere dependencias adicionales. Los secretos y los
+datos permanecen en `.local/fase3/`, excluida de Git y con permisos restringidos.
+Ver [instrucciones por etapa y reinicio](docs/FASE3.md#requisitos-y-ejecucion).
+Para ejecutar las pruebas en la consola integrada de Compass, seguir la
+[guía de demostración](docs/COMPASS_FASE3.md); sus capturas son la evidencia principal de esta entrega.
 
----
+```powershell
+.\scripts\laboratorio.ps1 -Accion Estado
+.\scripts\laboratorio.ps1 -Accion Detener
+```
 
-## Consulta 2 - Operador de comparación
+Detener conserva los datos. Para volver a levantar el laboratorio se usa
+`-Accion Iniciar`. Cada prueba exitosa de transacción agrega un riego y aumenta
+el contador una vez; las ejecuciones no borran el historial del laboratorio.
 
-### Código
+## Bitácora de failover
+
+El [escritor continuo](scripts/fase3/escritor.js) genera operaciones con ID único.
+Después de confirmar inserciones y una barrera de replicación, el orquestador
+termina forzosamente el proceso primario. El secundario inicia una elección y
+obtiene mayoría con el voto del árbitro; se registra su promoción y la reanudación
+de inserciones mientras el nodo original sigue detenido. Finalmente, se reinicia
+el nodo caído y se verifican las operaciones confirmadas en ambos nodos con datos.
+
+Las interrupciones durante la elección se registran y se reconcilian por ID;
+no se repiten automáticamente escrituras de resultado incierto.
+
+**Prueba ejecutada en Compass:** 84 inserciones confirmadas, conservadas en ambos
+nodos con datos; 36 confirmadas durante la caída. Las 4 interrupciones se
+reconciliaron por ID. El primario cambió de `localhost:27117` a `localhost:27118`.
+
+![Estado inicial en la consola de Compass](evidencias/fase3/compass/01-replica-set-inicial.jpg)
+
+![Interrupción real durante la elección](evidencias/fase3/compass/02a-failover-interrupcion.jpg)
+
+![Inserciones reanudadas en el nuevo primario](evidencias/fase3/compass/02b-failover-nuevo-primario.jpg)
+
+![Voto efectivo del árbitro leído desde su log en Compass](evidencias/fase3/compass/08-voto-arbitro.jpg)
+
+![Recuperación con los roles intercambiados](evidencias/fase3/compass/07-replica-set-recuperado.jpg)
+
+La [bitácora de Compass](evidencias/fase3/compass/README.md) distingue la ejecución
+en su consola, la terminación externa del proceso y la verificación independiente
+de ambos nodos. El voto se lee del log real del árbitro desde Compass: no es una
+consulta a una colección de votos ni una reconstrucción gráfica. La captura del
+escritor conserva las entradas del intervalo de caída, identificables por sus horas.
+Los [registros complementarios de pruebas externas](evidencias/fase3/RESULTADOS.md)
+se conservan como texto, con su propio identificador; no corresponden a las
+capturas de Compass ni se suman sus totales.
+
+**Límite del esquema PSA:** el árbitro vota pero no almacena ni confirma datos.
+Durante la caída, el escritor usa `w:1, j:true`, que permite continuidad con el
+primario disponible y su journal, pero no ofrece la garantía de `w: majority`.
+Las transacciones se ejecutan con ambos nodos de datos sanos y confirmación de
+mayoría. Para producción se preferirían tres nodos con datos en equipos distintos.
+
+## Transacción ACID: registrar un riego
+
+El proceso afecta dos documentos: incrementa `fincas.cantidad_riegos` y crea un
+evento en la nueva colección `riegos`. Ambos cambios deben ocurrir juntos.
+El [script completo comentado](scripts/fase3/transacciones.js) usa una sesión,
+`startTransaction()`, `commitTransaction()`, `abortTransaction()` y `endSession()`.
 
 ```javascript
-db.fincas.find({
-  superficie_hectareas: {
-    $gt: 20
+const session = database.getMongo().startSession();
+const tx = session.getDatabase('riegar_db');
+let transactionStarted = false;
+try {
+  session.startTransaction({
+    readConcern: { level: 'snapshot' },
+    writeConcern: { w: 'majority', j: true, wtimeout: 15000 },
+    maxCommitTimeMS: 15000
+  });
+  transactionStarted = true;
+  const result = tx.fincas.updateOne(
+    { finca_id: 'FIN002', estado: 'activa' },
+    { $inc: { cantidad_riegos: 1 } }
+  );
+  if (result.matchedCount !== 1) throw new Error('Finca no habilitada');
+  tx.riegos.insertOne({ _id: operation, finca_id: 'FIN002', fecha: new Date() });
+  if (fail) throw new Error('FALLO_NEGOCIO_PROVOCADO');
+  session.commitTransaction();
+  transactionStarted = false;
+} catch (error) {
+  // Un commit incierto requiere reconciliación; no se presume un rollback.
+  if (error.hasErrorLabel && error.hasErrorLabel('UnknownTransactionCommitResult')) {
+    throw error;
   }
-})
-```
-
-### Descripción
-
-Esta consulta obtiene las fincas cuya superficie es superior a 20 hectáreas.
-
-Se utiliza el operador `$gt` (`greater than`) sobre el campo numérico `superficie_hectareas`.
-
-Esta consulta puede ser útil para identificar establecimientos de mayor tamaño que podrían requerir una planificación hidráulica o de riego diferente.
-
-### Evidencia
-
-![Consulta con operador de comparación](evidencias/consulta-02.png)
-
----
-
-## Consulta 3 - Acceso a objetos anidados mediante dot notation
-
-### Código
-
-```javascript
-db.fincas.find({
-  "ubicacion.localidad": "San Martin"
-})
-```
-
-### Descripción
-
-Esta consulta permite buscar fincas ubicadas en la localidad de San Martin.
-
-El campo `localidad` se encuentra dentro del objeto `ubicacion`, por lo que se utiliza dot notation mediante `"ubicacion.localidad"`.
-
-Esto permite consultar propiedades internas de objetos anidados directamente desde MongoDB.
-
-### Evidencia
-
-![Consulta con dot notation](evidencias/consulta-03.png)
-
----
-
-## Consulta 4 - Proyección de campos
-
-### Código
-
-```javascript
-db.usuarios.find(
-  {
-    activo: true
-  },
-  {
-    _id: 0,
-    nombre: 1,
-    apellido: 1,
-    email: 1,
-    rol: 1
-  }
-)
-```
-
-### Descripción
-
-Esta consulta obtiene los usuarios activos del sistema y devuelve únicamente los campos necesarios para su visualización.
-
-El campo `_id` se excluye explícitamente utilizando `_id: 0`.
-
-Esto permite limitar la información devuelta por la consulta y obtener solamente los datos necesarios para una determinada operación.
-
-### Evidencia
-
-![Consulta con proyección](evidencias/consulta-04.png)
-
----
-
-## Consulta 5 - Filtrado de elementos dentro de un arreglo
-
-### Código
-
-```javascript
-db.fincas.find({
-  calculos_hidraulicos: {
-    $elemMatch: {
-      caudal_l_min: {
-        $gt: 300
-      },
-      presion_bar: {
-        $gte: 2.5
-      }
-    }
-  }
-})
-```
-
-### Descripción
-
-Esta consulta busca fincas que posean al menos un cálculo hidráulico cuyo caudal sea superior a 300 litros por minuto y cuya presión sea igual o superior a 2.5 bar.
-
-Se utiliza `$elemMatch` porque `calculos_hidraulicos` es un arreglo de subdocumentos.
-
-La consulta permite identificar sectores que presentan determinados requerimientos hidráulicos.
-
-### Evidencia
-
-![Consulta sobre arreglo](evidencias/consulta-05-a.png)
-
-![Resultado de consulta sobre arreglo](evidencias/consulta-05-b.png)
-
----
-
-# Operaciones de actualización y eliminación
-
-## Actualización 1 - Modificación mediante `$set`
-
-### Estado previo
-
-Antes de realizar la actualización, la finca `FIN001` poseía el siguiente estado:
-
-```javascript
-db.fincas.findOne(
-  { finca_id: "FIN001" },
-  {
-    _id: 0,
-    finca_id: 1,
-    nombre_finca: 1,
-    estado: 1,
-    ultima_revision: 1
-  }
-)
-```
-
-El resultado indicaba:
-
-```javascript
-{
-  finca_id: "FIN001",
-  nombre_finca: "Finca Aguero",
-  estado: "activa"
+  if (transactionStarted) session.abortTransaction();
+  throw error;
+} finally {
+  session.endSession();
 }
 ```
 
-### Código de actualización
+La atomicidad mantiene juntos los dos cambios. La regla de finca activa y la
+actualización coordinada preservan la consistencia del negocio; `snapshot`
+proporciona aislamiento y el commit con mayoría y journal solicita durabilidad.
 
-```javascript
-db.fincas.updateOne(
-  {
-    finca_id: "FIN001"
-  },
-  {
-    $set: {
-      estado: "mantenimiento",
-      ultima_revision: new Date()
-    }
-  }
-)
+Se prueban dos escenarios mediante lecturas posteriores fuera de la sesión:
+
+- **Éxito:** aumenta el contador y persiste exactamente un evento nuevo.
+- **Fallo después de ambas escrituras:** se aborta; la finca completa queda
+  idéntica a su estado previo, no aumenta el total de eventos y el ID abortado
+  no existe.
+
+En Compass, con `riegar_app`, el commit dejó el contador en **17** (antes **16**)
+y agregó un evento (de **2** a **3**). El fallo posterior mantuvo el contador en
+**17**, los eventos en **3**, la finca completa idéntica y el ID abortado ausente.
+
+![Commit real en Compass](evidencias/fase3/compass/03-transaccion-commit.jpg)
+
+![Rollback completo verificado en Compass](evidencias/fase3/compass/04-transaccion-rollback.jpg)
+
+## Reporte de securización
+
+La [plantilla de mongod.conf](infra/fase3/mongod.conf) exige lo siguiente en cada nodo:
+
+```yaml
+net:
+  bindIp: 127.0.0.1
+security:
+  authorization: enabled
+  keyFile: '<ruta-privada-local>'
+replication:
+  replSetName: riegarRS
 ```
 
-### Descripción
-
-Esta operación utiliza `$set` para realizar dos modificaciones sobre la finca `FIN001`.
-
-Primero cambia el campo `estado` de `activa` a `mantenimiento`.
-
-Además, agrega una nueva propiedad llamada `ultima_revision`, cuyo valor corresponde a la fecha y hora en que se realizó la actualización.
-
-Esta operación puede utilizarse para registrar cambios en el estado operativo de una finca y mantener información sobre su última revisión.
-
-### Resultado
-
-MongoDB confirmó que el documento fue encontrado y modificado correctamente:
-
-```javascript
-{
-  acknowledged: true,
-  matchedCount: 1,
-  modifiedCount: 1,
-  upsertedCount: 0
-}
-```
-
-Luego de la actualización, la finca pasó a contener:
-
-```javascript
-{
-  finca_id: "FIN001",
-  nombre_finca: "Finca Aguero",
-  estado: "mantenimiento",
-  ultima_revision: ISODate("...")
-}
-```
-
-### Evidencias
-
-![Estado previo al set](evidencias/update-set-antes.png)
-
-![Ejecución del set](evidencias/update-set-ejecucion.png)
-
-![Resultado del set](evidencias/update-set-despues.png)
-
----
-
-## Actualización 2 - Incremento atómico mediante `$inc`
-
-### Estado previo
-
-Antes de realizar la actualización, la finca `FIN002` poseía:
-
-```javascript
-db.fincas.findOne(
-  {
-    finca_id: "FIN002"
-  },
-  {
-    _id: 0,
-    finca_id: 1,
-    nombre_finca: 1,
-    cantidad_riegos: 1
-  }
-)
-```
-
-El valor inicial era:
-
-```javascript
-{
-  finca_id: "FIN002",
-  nombre_finca: "Los Alamos",
-  cantidad_riegos: 14
-}
-```
-
-### Código de actualización
-
-```javascript
-db.fincas.updateOne(
-  {
-    finca_id: "FIN002"
-  },
-  {
-    $inc: {
-      cantidad_riegos: 1
-    }
-  }
-)
-```
-
-### Descripción
-
-Esta operación utiliza `$inc` para incrementar de manera atómica el campo `cantidad_riegos`.
-
-El contador pasó de `14` a `15`.
-
-Esta operación puede utilizarse cada vez que se registra un nuevo evento de riego, evitando la necesidad de leer el valor, modificarlo manualmente y volver a almacenarlo.
-
-### Resultado
-
-MongoDB informó que el documento fue encontrado y modificado correctamente:
-
-```javascript
-{
-  acknowledged: true,
-  matchedCount: 1,
-  modifiedCount: 1,
-  upsertedCount: 0
-}
-```
-
-Después de la operación:
-
-```javascript
-{
-  finca_id: "FIN002",
-  nombre_finca: "Los Alamos",
-  cantidad_riegos: 15
-}
-```
-
-### Evidencias
-
-![Valor previo al incremento](evidencias/update-inc-antes.png)
-
-![Ejecución del incremento](evidencias/update-inc-ejecucion.png)
-
-![Resultado del incremento](evidencias/update-inc-despues.png)
-
----
-
-## Eliminación segura mediante `deleteOne()`
-
-### Documento previo a la eliminación
-
-Para demostrar una eliminación segura se incluyó inicialmente un documento temporal identificado como `FIN011`.
-
-Antes de eliminarlo se verificó su existencia mediante:
-
-```javascript
-db.fincas.findOne(
-  {
-    finca_id: "FIN011",
-    registro_prueba: true
-  },
-  {
-    _id: 0,
-    finca_id: 1,
-    nombre_finca: 1,
-    estado: 1,
-    registro_prueba: 1
-  }
-)
-```
-
-El documento encontrado era:
-
-```javascript
-{
-  finca_id: "FIN011",
-  nombre_finca: "Registro temporal",
-  estado: "prueba",
-  registro_prueba: true
-}
-```
-
-### Código de eliminación
-
-```javascript
-db.fincas.deleteOne({
-  finca_id: "FIN011",
-  registro_prueba: true
-})
-```
-
-### Descripción
-
-La eliminación utiliza un filtro compuesto por `finca_id` y `registro_prueba`.
-
-De esta forma, la operación apunta específicamente al documento temporal y reduce el riesgo de eliminar accidentalmente otro registro de la colección.
-
-### Resultado
-
-MongoDB confirmó la eliminación de un único documento:
-
-```javascript
-{
-  acknowledged: true,
-  deletedCount: 1
-}
-```
-
-Luego se realizó nuevamente la búsqueda:
-
-```javascript
-db.fincas.findOne({
-  finca_id: "FIN011",
-  registro_prueba: true
-})
-```
-
-El resultado obtenido fue:
-
-```javascript
-null
-```
-
-Esto confirma que el documento dejó de existir.
-
-Finalmente se verificó la cantidad total de documentos:
-
-```javascript
-db.fincas.countDocuments()
-```
-
-Resultado:
-
-```text
-10
-```
-
-De esta manera, la colección continúa cumpliendo con el requisito de contar con al menos 10 documentos.
-
-### Evidencias
-
-![Documento antes de eliminar](evidencias/delete-antes.png)
-
-![Ejecución de deleteOne](evidencias/delete-ejecucion.png)
-
-![Comprobación posterior a la eliminación](evidencias/delete-despues.png)
-
----
-
-# Script de consultas
-
-Las consultas MQL y las operaciones de actualización y eliminación utilizadas en esta implementación se encuentran almacenadas en:
-
-`/scripts/consultas.js`
-
-El archivo contiene las cinco consultas de lectura y las tres operaciones de modificación desarrolladas durante la actividad, acompañadas por comentarios descriptivos.
-
-Las operaciones fueron probadas utilizando Mongosh conectado a la base de datos local `riegar_db`.
-
----
-
-# Estructura del proyecto
-
-```text
-Proyecto-Riegar-MongoDB/
-│
-├── scripts/
-│   ├── fincas.json
-│   ├── usuarios.json
-│   └── consultas.js
-│
-├── evidencias/
-│   ├── consulta-01.png
-│   ├── consulta-02.png
-│   ├── consulta-03.png
-│   ├── consulta-04.png
-│   ├── consulta-05-a.png
-│   ├── consulta-05-b.png
-│   ├── update-set-antes.png
-│   ├── update-set-ejecucion.png
-│   ├── update-set-despues.png
-│   ├── update-inc-antes.png
-│   ├── update-inc-ejecucion.png
-│   ├── update-inc-despues.png
-│   ├── delete-antes.png
-│   ├── delete-ejecucion.png
-│   └── delete-despues.png
-│
-└── README.md
-```
-
----
-
-# Requisitos implementados
-
-Durante esta fase se implementaron los siguientes requisitos:
-
-- Creación de la base de datos `riegar_db`.
-- Creación de las colecciones `fincas` y `usuarios`.
-- Creación de datasets de prueba en formato JSON.
-- Carga de al menos 10 documentos por colección principal.
-- Utilización de documentos con estructuras variables.
-- Consulta de coincidencia exacta.
-- Consulta utilizando un operador de comparación.
-- Consulta mediante dot notation.
-- Consulta utilizando proyección de campos con exclusión de `_id`.
-- Consulta sobre arreglos mediante `$elemMatch`.
-- Actualización mediante `$set`.
-- Incremento atómico mediante `$inc`.
-- Eliminación segura mediante `deleteOne()`.
-- Creación del archivo `consultas.js`.
-- Documentación de las consultas y operaciones ejecutadas.
-- Registro de evidencias de ejecución mediante MongoDB Shell.
-
----
-
-# Conclusión
-
-En esta fase se realizó la implementación física del modelo de datos del proyecto Riegar utilizando MongoDB.
-
-La utilización de una base de datos documental permitió representar información de las fincas mediante objetos anidados, arreglos y propiedades opcionales, adaptando la estructura de cada documento a las necesidades particulares del negocio.
-
-También se desarrollaron consultas MQL para recuperar información relevante, realizar búsquedas sobre campos anidados, trabajar con arreglos y limitar los datos devueltos mediante proyecciones.
-
-Finalmente, se implementaron operaciones de actualización atómicas mediante `$set` y `$inc`, además de una eliminación segura utilizando `deleteOne()` con un criterio de filtrado específico.
-
-Las pruebas realizadas mediante Mongosh permitieron comprobar el funcionamiento correcto de las consultas y operaciones desarrolladas.
+Se habilita autorización desde el arranque y se autentican los miembros mediante
+una clave compartida. Se crea el primer administrador usando la excepción
+localhost, que se cierra al existir el primer usuario.
+
+| Cuenta del motor | Base de autenticación | Rol | Alcance |
+| --- | --- | --- | --- |
+| `riegar_admin` | `admin` | `root` | Administración general del laboratorio |
+| `riegar_app` | `riegar_db` | `readWrite` | Lectura/escritura solo en `riegar_db` |
+
+Los documentos de `usuarios` pertenecen al dominio de RiegAR y no conceden estos
+permisos del motor. La aplicación nunca utiliza la cuenta administrativa.
+`readWrite` incluye operaciones de estructura dentro de su propia base; para un
+despliegue real podrían definirse roles aún más específicos por colección.
+
+Las [pruebas de seguridad](scripts/fase3/seguridad.js) comprueban el rechazo de
+lecturas y escrituras anónimas con código `13 Unauthorized` en ambos nodos con
+datos, el acceso autorizado de la aplicación y el rechazo de operaciones fuera
+de su base o sobre la administración de usuarios.
+
+En Compass se comprobó la lectura permitida con `riegar_app` y tres rechazos
+por código 13: leer usuarios del motor, escribir en otra base y administrar
+usuarios. Al intentar abrir una conexión sin credenciales, Compass rechazó
+la operación inicial con `Command buildInfo requires authentication`; por ello
+no llegó a habilitar su consola anónima. Las pruebas de lectura/escritura anónima
+sobre colecciones se conservan en el script externo y sus registros.
+
+![Privilegios mínimos comprobados en la consola](evidencias/fase3/compass/05-seguridad-aplicacion.jpg)
+
+![Conexión anónima rechazada por Compass](evidencias/fase3/compass/06-seguridad-anonimo.jpg)
+
+![Reconciliación mediante consulta final en Compass](evidencias/fase3/compass/09-reconciliacion.jpg)
+
+Se elimina el acceso a los datos sin credenciales y se limita la escucha a la
+interfaz local. Esto protege frente al vector de exposición anónima descrito en
+la consigna, pero **no garantiza inmunidad absoluta**. Este laboratorio no incluye
+TLS, backups ni cambios del firewall. Una implementación remota necesita esas
+medidas, gestión de secretos y actualizaciones; la replicación no reemplaza un
+backup. La securización aquí documentada corresponde a los puertos 27117–27119,
+no a la instancia histórica de 27017.
+
+## Evidencia, scripts y referencias
+
+- [Guía técnica completa y estructura de archivos](docs/FASE3.md).
+- [Cómo ejecutar la demostración en Compass](docs/COMPASS_FASE3.md).
+- [Bitácora y capturas directas de Compass](evidencias/fase3/compass/README.md).
+- [Registros complementarios de pruebas externas](evidencias/fase3/RESULTADOS.md).
+- [Scripts de la Fase 3](scripts/fase3/).
+- [Configuración de Replica Sets con keyfile](https://www.mongodb.com/docs/manual/tutorial/deploy-replica-set-with-keyfile-access-control/).
+- [Elecciones](https://www.mongodb.com/docs/manual/core/replica-set-elections/) y [árbitros](https://www.mongodb.com/docs/v8.0/core/replica-set-arbiter/).
+- [Transacciones](https://www.mongodb.com/docs/manual/core/transactions/) y [roles](https://www.mongodb.com/docs/manual/reference/built-in-roles/).

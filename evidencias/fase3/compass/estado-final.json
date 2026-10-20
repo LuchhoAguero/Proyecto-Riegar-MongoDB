@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-10-20T12:26:47.388Z",
+  "replicaSet": "riegarRS",
+  "termino": 7,
+  "miembros": [
+    {
+      "nodo": "localhost:27117",
+      "estado": "SECONDARY",
+      "disponible": true
+    },
+    {
+      "nodo": "localhost:27118",
+      "estado": "PRIMARY",
+      "disponible": true
+    },
+    {
+      "nodo": "localhost:27119",
+      "estado": "ARBITER",
+      "disponible": true
+    }
+  ]
+}

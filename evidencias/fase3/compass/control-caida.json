@@ -1,0 +1,8 @@
+{
+    "run":  "6ad75d75190f137183924a73",
+    "reinicio":  "2026-10-20T12:24:59.9139689Z",
+    "nuevoPrimarioEsperado":  "localhost:27118",
+    "pidDetenido":  8756,
+    "caida":  "2026-10-20T12:24:24.5301403Z",
+    "primarioOriginal":  "localhost:27117"
+}
