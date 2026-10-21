@@ -1,17 +1,56 @@
 # Proyecto RiegAR — Base de Datos 3
 
-Este repositorio reúne las fases del proyecto MongoDB. La Fase 2 conserva su
-modelo documental, sus datos y sus pruebas; la Fase 3 agrega un laboratorio
-independiente de resiliencia, transacciones y seguridad.
+RiegAR organiza información de fincas, usuarios y cálculos hidráulicos para
+consultar establecimientos agrícolas y registrar operaciones de riego.
+Este proyecto académico implementa su base documental en MongoDB; los scripts
+y Compass representan los accesos de la aplicación durante las demostraciones.
+
+Este repositorio integra el diseño de la Fase 1, la implementación de la Fase 2
+y el laboratorio de resiliencia, transacciones y seguridad de la Fase 3.
 
 | Etapa | Documentación | Código y datos | Evidencias |
 | --- | --- | --- | --- |
+| Fase 1: dominio y modelo documental | [Modelo y decisiones de diseño](docs/FASE1.md) | Ejemplos JSON del modelo implementado | Comparación con el diseño inicial |
 | Fase 2: modelo e implementación | [Reporte de Fase 2](docs/FASE2.md) | `scripts/fincas.json`, `scripts/usuarios.json`, `scripts/consultas.js` | Capturas originales en `evidencias/` |
 | Fase 3: laboratorio distribuido | [Guía de Fase 3](docs/FASE3.md) y [demostración en Compass](docs/COMPASS_FASE3.md) | [Scripts de Fase 3](scripts/fase3/), `scripts/laboratorio.ps1`, `infra/fase3/` | [Capturas directas y resultados de Compass](evidencias/fase3/compass/README.md) |
 
 **Se continúa en este mismo repositorio de la Fase 2.** La base original de
 `localhost:27017` se conserva; el laboratorio usa 27117, 27118 y 27119.
 No es necesario crear otro repositorio ni volver a cargar el modelo original.
+
+## Modelo de datos y elección de MongoDB
+
+La consulta habitual reúne ubicación, cultivos y cálculos de una finca.
+MongoDB permite representar esa información relacionada en un documento y
+consultar sus objetos y arreglos con MQL. Las propiedades opcionales permiten
+describir fincas con pozo o sistemas de riego particulares. Esta elección responde
+a esos patrones de acceso; no demuestra por sí sola una ventaja de rendimiento
+frente a una base relacional.
+
+| Colección de negocio | Contenido y relación |
+| --- | --- |
+| `fincas` | Identificación, ubicación y propietario anidados, cultivos, cálculos y contador de riegos. |
+| `usuarios` | Perfil, rol del negocio y referencias por `fincas_asignadas` a códigos `finca_id`. |
+| `riegos` | Eventos independientes relacionados con una finca por `finca_id`; se agregan en la Fase 3. |
+
+El [modelo completo](docs/FASE1.md) incluye ejemplos JSON, patrones de acceso,
+fundamentos de anidamiento y referencias y límites de consistencia y crecimiento.
+Los usuarios de negocio no son las cuentas que autentican contra MongoDB.
+
+## Cambios desde el diseño inicial
+
+El diseño inicial usaba identificadores ilustrativos similares a ObjectId,
+ubicación como texto y una referencia `propietario_id`. La implementación usa
+códigos de negocio (`USR001`, `FIN001`), ubicación estructurada y datos de contacto
+del propietario anidados. Los cálculos iniciales de geometría se sustituyeron en
+el dataset por ejemplos de caudal y presión; no se presenta esa sustitución como
+una equivalencia hidráulica ni como un cálculo ejecutado por MongoDB.
+
+La Fase 3 incorporó `riegos` para registrar un evento y aumentar el contador de
+su finca dentro de una transacción. El contador conserva un valor histórico
+inicial; no equivale necesariamente al número de eventos cargados. Se verifica
+el incremento coordinado de ambos, no una igualdad absoluta entre sus totales.
+Ver [comparación y limitaciones](docs/FASE1.md#evolución-entre-fases).
 
 ---
 
