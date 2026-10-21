@@ -54,6 +54,18 @@ Ver [comparación y limitaciones](docs/FASE1.md#evolución-entre-fases).
 
 ---
 
+## Consultas integradas para el final
+
+Se ejecutaron las **5 lecturas y 3 escrituras** sobre el Replica Set seguro con
+`riegar_app`, desde la consola de Compass: **8/8 aprobadas**. Las escrituras
+usan una finca temporal propia que se elimina al terminar. Una verificación
+externa de documentos completos confirmó que las fincas, usuarios y riegos
+previos quedaron intactos.
+
+Ver [código MQL, problemas de negocio, resultados y ocho capturas](docs/CONSULTAS_FINAL.md).
+Esta demostración integra las consultas de Fase 2 con la infraestructura de
+Fase 3; las capturas originales se conservan como antecedentes.
+
 # Fase 3 — Resiliencia, transacciones y securización
 
 ## Arquitectura del laboratorio

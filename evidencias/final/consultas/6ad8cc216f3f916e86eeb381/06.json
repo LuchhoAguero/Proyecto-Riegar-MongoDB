@@ -1,0 +1,34 @@
+{
+  "paso": 6,
+  "run": "6ad8cc216f3f916e86eeb381",
+  "replicaSet": "riegarRS",
+  "base": "riegar_db",
+  "usuario": "riegar_app",
+  "titulo": "$set: modificar estado y agregar revision_final",
+  "mql": "db.fincas.updateOne({\"finca_id\":\"FINAL_PRUEBA_6ad8cc216f3f916e86eeb381\",\"registro_prueba\":true,\"corrida_final\":\"6ad8cc216f3f916e86eeb381\"}, {$set:{estado:\"mantenimiento\",revision_final:true}})",
+  "antes": {
+    "finca_id": "FINAL_PRUEBA_6ad8cc216f3f916e86eeb381",
+    "nombre_finca": "Finca temporal de demostracion",
+    "registro_prueba": true,
+    "corrida_final": "6ad8cc216f3f916e86eeb381",
+    "estado": "activa",
+    "cantidad_riegos": 0
+  },
+  "operacion": {
+    "acknowledged": true,
+    "insertedId": null,
+    "matchedCount": 1,
+    "modifiedCount": 1,
+    "upsertedCount": 0
+  },
+  "despues": {
+    "finca_id": "FINAL_PRUEBA_6ad8cc216f3f916e86eeb381",
+    "nombre_finca": "Finca temporal de demostracion",
+    "registro_prueba": true,
+    "corrida_final": "6ad8cc216f3f916e86eeb381",
+    "estado": "mantenimiento",
+    "cantidad_riegos": 0,
+    "revision_final": true
+  },
+  "resultado": "PASS"
+}

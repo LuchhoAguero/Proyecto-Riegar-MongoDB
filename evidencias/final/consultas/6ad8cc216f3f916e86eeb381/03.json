@@ -1,0 +1,43 @@
+{
+  "paso": 3,
+  "run": "6ad8cc216f3f916e86eeb381",
+  "replicaSet": "riegarRS",
+  "base": "riegar_db",
+  "usuario": "riegar_app",
+  "titulo": "Notacion de punto: fincas de San Martin",
+  "mql": "db.fincas.find({'ubicacion.localidad':'San Martin'}, {_id:0,finca_id:1,'ubicacion.localidad':1}).sort({finca_id:1})",
+  "cantidad": 5,
+  "documentos": [
+    {
+      "finca_id": "FIN001",
+      "ubicacion": {
+        "localidad": "San Martin"
+      }
+    },
+    {
+      "finca_id": "FIN004",
+      "ubicacion": {
+        "localidad": "San Martin"
+      }
+    },
+    {
+      "finca_id": "FIN006",
+      "ubicacion": {
+        "localidad": "San Martin"
+      }
+    },
+    {
+      "finca_id": "FIN009",
+      "ubicacion": {
+        "localidad": "San Martin"
+      }
+    },
+    {
+      "finca_id": "FIN010",
+      "ubicacion": {
+        "localidad": "San Martin"
+      }
+    }
+  ],
+  "resultado": "PASS"
+}

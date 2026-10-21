@@ -1,0 +1,45 @@
+{
+  "origen": "Capturas directas de la ventana real de MongoDB Compass, sin retoques",
+  "archivos": [
+    {
+      "archivo": "01-compass.jpg",
+      "sha256": "334fb6074ca8a7c50f2c253cce0bc038a2d43eb9e3bb39d0896c4081d37010cd",
+      "bytes": 99578
+    },
+    {
+      "archivo": "02-compass.jpg",
+      "sha256": "c24c4d63a94e63138327d4599909db51e32b2aaf193e6a709ce5fc18e2f2fc4a",
+      "bytes": 107350
+    },
+    {
+      "archivo": "03-compass.jpg",
+      "sha256": "d57d4fd315bb0c3f4923c3b4eb22b75031436b0332edb64d3693128fb9fd073d",
+      "bytes": 118868
+    },
+    {
+      "archivo": "04-compass.jpg",
+      "sha256": "942d6c2be318e9e9bd23dd1f7695cf300b7077145a217487d9a12bf523200419",
+      "bytes": 136061
+    },
+    {
+      "archivo": "05-compass.jpg",
+      "sha256": "b98d3306955010a65de5acbe76e80bb6d2715b77f1bb6f69b23b41917ada0c15",
+      "bytes": 160972
+    },
+    {
+      "archivo": "06-compass.jpg",
+      "sha256": "42dfe8177d91b7f7783611f7ce70787ddcaeeea5fb096cf9c991dae2b0bc97be",
+      "bytes": 151505
+    },
+    {
+      "archivo": "07-compass.jpg",
+      "sha256": "13c47124e132412ad3ef09c11eae11875a0b82603a620ca1b1a4f19e1ea1f4c8",
+      "bytes": 135792
+    },
+    {
+      "archivo": "08-compass.jpg",
+      "sha256": "a0461d8e6bb994ab46ccc5d0ce121ad2ad2255f2abeda4721ea5f24348662db8",
+      "bytes": 125271
+    }
+  ]
+}

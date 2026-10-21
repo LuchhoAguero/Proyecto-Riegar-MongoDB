@@ -1,0 +1,12 @@
+{
+  "run": "6ad8cc216f3f916e86eeb381",
+  "resultado": "PASS",
+  "origen": "Mongosh externo: comparacion de documentos completos antes y despues",
+  "coleccionesIntactas": [
+    "fincas",
+    "usuarios",
+    "riegos"
+  ],
+  "consultasAprobadas": 8,
+  "temporalAusente": true
+}
