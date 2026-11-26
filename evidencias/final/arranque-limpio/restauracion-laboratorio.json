@@ -1,0 +1,27 @@
+{
+  "resultado": "PASS",
+  "laboratorioHabitualRestaurado": true,
+  "fincasYUsuariosIntactos": true,
+  "eventosPreviosIntactos": 3,
+  "semillasHistoricasAgregadas": 10,
+  "totalRiegos": 13,
+  "contadorFIN002": 17,
+  "referencia27017ConsultadaSoloLectura": true,
+  "miembros": [
+    {
+      "name": "localhost:27117",
+      "state": "PRIMARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27118",
+      "state": "SECONDARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27119",
+      "state": "ARBITER",
+      "health": 1
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "paso": 8,
+  "run": "6ad8dce4e1395aa5a2d63f23",
+  "replicaSet": "riegarRS",
+  "base": "riegar_db",
+  "usuario": "riegar_app",
+  "titulo": "deleteOne: borrar exclusivamente la finca temporal",
+  "mql": "db.fincas.deleteOne({\"finca_id\":\"FINAL_PRUEBA_6ad8dce4e1395aa5a2d63f23\",\"registro_prueba\":true,\"corrida_final\":\"6ad8dce4e1395aa5a2d63f23\"})",
+  "totalesFinales": {
+    "fincas": 10,
+    "usuarios": 10
+  },
+  "antes": {
+    "finca_id": "FINAL_PRUEBA_6ad8dce4e1395aa5a2d63f23",
+    "nombre_finca": "Finca temporal de demostracion",
+    "registro_prueba": true,
+    "corrida_final": "6ad8dce4e1395aa5a2d63f23",
+    "estado": "mantenimiento",
+    "cantidad_riegos": 1,
+    "revision_final": true
+  },
+  "operacion": {
+    "acknowledged": true,
+    "deletedCount": 1
+  },
+  "despues": null,
+  "resultado": "PASS"
+}

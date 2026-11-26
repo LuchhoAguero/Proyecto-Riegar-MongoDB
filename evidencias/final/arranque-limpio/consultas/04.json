@@ -1,0 +1,67 @@
+{
+  "paso": 4,
+  "run": "6ad8dce4e1395aa5a2d63f23",
+  "replicaSet": "riegarRS",
+  "base": "riegar_db",
+  "usuario": "riegar_app",
+  "titulo": "Proyeccion: usuarios activos sin _id",
+  "mql": "db.usuarios.find({activo:true}, {_id:0,nombre:1,apellido:1,email:1,rol:1}).sort({nombre:1})",
+  "cantidad": 9,
+  "documentos": [
+    {
+      "apellido": "Martinez",
+      "email": "ana@riegar.com",
+      "nombre": "Ana",
+      "rol": "administrador"
+    },
+    {
+      "apellido": "Morales",
+      "email": "antonio@gmail.com",
+      "nombre": "Antonio",
+      "rol": "propietario"
+    },
+    {
+      "apellido": "Lopez",
+      "email": "carlos@gmail.com",
+      "nombre": "Carlos",
+      "rol": "propietario"
+    },
+    {
+      "apellido": "Aguero",
+      "email": "jose@gmail.com",
+      "nombre": "Jose",
+      "rol": "propietario"
+    },
+    {
+      "apellido": "Gomez",
+      "email": "laura@gmail.com",
+      "nombre": "Laura",
+      "rol": "propietario"
+    },
+    {
+      "apellido": "Garcia",
+      "email": "lucia@gmail.com",
+      "nombre": "Lucia",
+      "rol": "propietario"
+    },
+    {
+      "apellido": "Fernandez",
+      "email": "maria@gmail.com",
+      "nombre": "Maria",
+      "rol": "propietario"
+    },
+    {
+      "apellido": "Sosa",
+      "email": "martin@riegar.com",
+      "nombre": "Martin",
+      "rol": "tecnico"
+    },
+    {
+      "apellido": "Torres",
+      "email": "miguel@gmail.com",
+      "nombre": "Miguel",
+      "rol": "propietario"
+    }
+  ],
+  "resultado": "PASS"
+}

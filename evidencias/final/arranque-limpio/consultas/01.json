@@ -1,0 +1,45 @@
+{
+  "paso": 1,
+  "run": "6ad8dce4e1395aa5a2d63f23",
+  "replicaSet": "riegarRS",
+  "base": "riegar_db",
+  "usuario": "riegar_app",
+  "titulo": "Coincidencia exacta: fincas activas",
+  "mql": "db.fincas.find({estado:'activa'}, {_id:0,finca_id:1,estado:1}).sort({finca_id:1})",
+  "cantidad": 8,
+  "documentos": [
+    {
+      "finca_id": "FIN001",
+      "estado": "activa"
+    },
+    {
+      "finca_id": "FIN002",
+      "estado": "activa"
+    },
+    {
+      "finca_id": "FIN003",
+      "estado": "activa"
+    },
+    {
+      "finca_id": "FIN005",
+      "estado": "activa"
+    },
+    {
+      "finca_id": "FIN006",
+      "estado": "activa"
+    },
+    {
+      "finca_id": "FIN008",
+      "estado": "activa"
+    },
+    {
+      "finca_id": "FIN009",
+      "estado": "activa"
+    },
+    {
+      "finca_id": "FIN010",
+      "estado": "activa"
+    }
+  ],
+  "resultado": "PASS"
+}

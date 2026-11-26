@@ -1,0 +1,27 @@
+{
+  "resultado": "PASS",
+  "origen": "Mongosh externo y PowerShell sobre copia publica sin datos ni credenciales previas",
+  "sistema": "Windows",
+  "configuracionGeneradaDesdeCero": true,
+  "credencialesNuevas": true,
+  "inicializacionRepetidaSinDuplicarSemillas": true,
+  "documentosIniciales": {
+    "fincas": 10,
+    "usuarios": 10,
+    "riegos": 10
+  },
+  "consultasAprobadas": 8,
+  "insercionesConfirmadasYPersistidas": 93,
+  "insercionesDuranteCaida": 12,
+  "transaccionesAprobadas": 2,
+  "pruebasSeguridadAprobadas": 12,
+  "nodosDePruebaDetenidos": true,
+  "fuentesSha256": {
+    "scripts/laboratorio.ps1": "3c526036f694b1444c1a5a223e6ebd2bdc5be86b698e26254e79e325c8366539",
+    "scripts/fase3/inicializar.js": "1ca03f0685a6548442116add9dde7e48c01f9ca8d8b5ea81b0eac716cc473d1d",
+    "scripts/fase3/common.js": "94e780ffa5aa82d42a264db8e936646058cf2caafcc72db7d4101113801618be",
+    "scripts/riegos.json": "f5bfc8b94f336548a108bbcd4a9da5b4778523145127eab8b8680e5b4ef8f557",
+    "scripts/final/consultas-compass.js": "f32c56cd54d0795660aee02874870d67e7629bf20fec06c66927db85b4c3d426",
+    "scripts/final/comprobar-arranque.js": "44c7654562904128b9cc4cef79af15cf4950a7262c7360227fd932a574e63f20"
+  }
+}

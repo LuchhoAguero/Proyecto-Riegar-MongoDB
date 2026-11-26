@@ -1,0 +1,75 @@
+{
+  "time": "2026-10-21T15:41:33.760Z",
+  "set": "riegarRS",
+  "term": 2,
+  "members": [
+    {
+      "name": "localhost:27117",
+      "state": "SECONDARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27118",
+      "state": "PRIMARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27119",
+      "state": "ARBITER",
+      "health": 1
+    }
+  ],
+  "election": {
+    "lastElectionReason": "electionTimeout",
+    "lastElectionDate": "2026-10-21T15:40:44.784Z",
+    "electionTerm": {
+      "high": 0,
+      "low": 2,
+      "unsigned": false
+    },
+    "lastCommittedOpTimeAtElection": {
+      "ts": {
+        "$timestamp": "7699146490635091971"
+      },
+      "t": {
+        "high": 0,
+        "low": 1,
+        "unsigned": false
+      }
+    },
+    "lastSeenWrittenOpTimeAtElection": {
+      "ts": {
+        "$timestamp": "7699146490635091971"
+      },
+      "t": {
+        "high": 0,
+        "low": 1,
+        "unsigned": false
+      }
+    },
+    "lastSeenOpTimeAtElection": {
+      "ts": {
+        "$timestamp": "7699146490635091971"
+      },
+      "t": {
+        "high": 0,
+        "low": 1,
+        "unsigned": false
+      }
+    },
+    "numVotesNeeded": 2,
+    "priorityAtElection": 1,
+    "electionTimeoutMillis": {
+      "high": 0,
+      "low": 10000,
+      "unsigned": false
+    },
+    "numCatchUpOps": {
+      "high": 0,
+      "low": 0,
+      "unsigned": false
+    },
+    "newTermStartDate": "2026-10-21T15:40:46.690Z",
+    "wMajorityWriteAvailabilityDate": "2026-10-21T15:40:55.556Z"
+  }
+}

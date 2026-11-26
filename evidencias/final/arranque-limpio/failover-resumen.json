@@ -1,0 +1,26 @@
+{
+  "time": "2026-10-21T15:41:32.074Z",
+  "run": "c443fda5f43b426d97540597051c5c15",
+  "confirmed": 93,
+  "persisted": 93,
+  "interrupted": 3,
+  "reconciled": [
+    {
+      "id": "c443fda5f43b426d97540597051c5c15:7",
+      "persisted": false
+    },
+    {
+      "id": "c443fda5f43b426d97540597051c5c15:8",
+      "persisted": false
+    },
+    {
+      "id": "c443fda5f43b426d97540597051c5c15:9",
+      "persisted": false
+    }
+  ],
+  "writesDuringOutage": 12,
+  "originalPrimary": "localhost:27117",
+  "newPrimary": "localhost:27118",
+  "recoveredSecondary": "localhost:27117",
+  "passed": true
+}

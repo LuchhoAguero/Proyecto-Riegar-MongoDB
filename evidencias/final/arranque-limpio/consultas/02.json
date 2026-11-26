@@ -1,0 +1,33 @@
+{
+  "paso": 2,
+  "run": "6ad8dce4e1395aa5a2d63f23",
+  "replicaSet": "riegarRS",
+  "base": "riegar_db",
+  "usuario": "riegar_app",
+  "titulo": "Comparacion: fincas de mas de 20 hectareas",
+  "mql": "db.fincas.find({superficie_hectareas:{$gt:20}}, {_id:0,finca_id:1,superficie_hectareas:1}).sort({finca_id:1})",
+  "cantidad": 5,
+  "documentos": [
+    {
+      "finca_id": "FIN002",
+      "superficie_hectareas": 24
+    },
+    {
+      "finca_id": "FIN005",
+      "superficie_hectareas": 31.2
+    },
+    {
+      "finca_id": "FIN007",
+      "superficie_hectareas": 22.4
+    },
+    {
+      "finca_id": "FIN008",
+      "superficie_hectareas": 27.6
+    },
+    {
+      "finca_id": "FIN010",
+      "superficie_hectareas": 35.1
+    }
+  ],
+  "resultado": "PASS"
+}

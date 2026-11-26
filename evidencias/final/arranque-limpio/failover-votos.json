@@ -1,0 +1,888 @@
+[
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.970-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.970-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.970-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.970-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.970-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.971-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.971-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.971-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.971-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:35.971-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:36.973-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:36.973-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:36.973-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:36.973-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:36.973-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:37.973-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:37.973-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:37.973-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:37.973-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:37.973-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:38.974-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:38.974-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:38.974-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:38.974-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:38.974-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:39.975-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:39.975-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:39.975-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:39.975-03:00",
+        "id":  3873113,
+        "message":  "Cannot select sync source which is not ahead of me",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false,
+                           "syncSourceCandidateLastAppliedOpTime":  {
+                                                                        "ts":  {
+                                                                                   "$timestamp":  {
+                                                                                                      "t":  1792597231,
+                                                                                                      "i":  2
+                                                                                                  }
+                                                                               },
+                                                                        "t":  1
+                                                                    },
+                           "lastOpTimeFetched":  {
+                                                     "ts":  {
+                                                                "$timestamp":  {
+                                                                                   "t":  1792597233,
+                                                                                   "i":  3
+                                                                               }
+                                                            },
+                                                     "t":  1
+                                                 }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:39.975-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:40.975-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:40.975-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:40.976-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:40.976-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:40.976-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:41.976-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:41.976-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:41.976-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:41.976-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:41.976-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:42.976-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:42.976-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:42.976-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:42.976-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:42.976-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:43.977-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:43.978-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:43.978-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:43.978-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:43.978-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.783-03:00",
+        "id":  4615652,
+        "message":  "Starting an election, since we\u0027ve seen no PRIMARY in election timeout period",
+        "attributes":  {
+                           "electionTimeoutPeriodMillis":  10000
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.783-03:00",
+        "id":  21438,
+        "message":  "Conducting a dry run election to see if we could be elected",
+        "attributes":  {
+                           "currentTerm":  1
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.784-03:00",
+        "id":  51799,
+        "message":  "VoteRequester processResponse",
+        "attributes":  {
+                           "term":  1,
+                           "dryRun":  true,
+                           "vote":  "yes",
+                           "from":  "localhost:27119",
+                           "message":  {
+                                           "term":  1,
+                                           "voteGranted":  true,
+                                           "reason":  "",
+                                           "ok":  1
+                                       }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.784-03:00",
+        "id":  21444,
+        "message":  "Dry election run succeeded, running for election",
+        "attributes":  {
+                           "newTerm":  2
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.784-03:00",
+        "id":  6015300,
+        "message":  "Storing last vote document in local storage for my election",
+        "attributes":  {
+                           "lastVote":  {
+                                            "term":  2,
+                                            "candidateIndex":  1
+                                        }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.793-03:00",
+        "id":  51799,
+        "message":  "VoteRequester processResponse",
+        "attributes":  {
+                           "term":  2,
+                           "dryRun":  false,
+                           "vote":  "yes",
+                           "from":  "localhost:27119",
+                           "message":  {
+                                           "term":  2,
+                                           "voteGranted":  true,
+                                           "reason":  "",
+                                           "ok":  1
+                                       }
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.794-03:00",
+        "id":  21450,
+        "message":  "Election succeeded, assuming primary role",
+        "attributes":  {
+                           "term":  2
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.794-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.794-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.794-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.794-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:44.794-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:45.794-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:45.795-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:45.795-03:00",
+        "id":  8423402,
+        "message":  "Failed to select a sync source on the first attempt. Starting second attempt",
+        "attributes":  null
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:45.795-03:00",
+        "id":  3873106,
+        "message":  "Cannot select sync source because it is not up",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27117",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27118,
+        "time":  "2026-10-21T12:40:45.795-03:00",
+        "id":  3873107,
+        "message":  "Cannot select sync source because it is not readable",
+        "attributes":  {
+                           "syncSourceCandidate":  "localhost:27119",
+                           "usingPriorityPort":  false
+                       }
+    },
+    {
+        "port":  27119,
+        "time":  "2026-10-21T12:40:44.784-03:00",
+        "id":  23980,
+        "message":  "Responding to vote request",
+        "attributes":  {
+                           "request":  "{ replSetRequestVotes: 1, setName: \"riegarRS\", dryRun: true, term: 1, candidateIndex: 1, configVersion: 1, configTerm: 1, lastWrittenOpTime: { ts: Timestamp(1792597233, 3), t: 1 }, lastAppliedOpTime: { ts: Timestamp(1792597233, 3), t: 1 } }",
+                           "response":  "{ term: 1, voteGranted: true, reason: \"\" }",
+                           "replicaSetStatus":  "Current replSetGetStatus output: { set: \"riegarRS\", date: new Date(1792597244784), myState: 7, term: 1, syncSourceHost: \"\", syncSourceId: -1, heartbeatIntervalMillis: 2000, majorityVoteCount: 2, writeMajorityCount: 2, votingMembersCount: 3, writableVotingMembersCount: 2, optimes: { lastCommittedOpTime: { ts: Timestamp(1792597233, 3), t: 1 }, lastCommittedWallTime: new Date(1792597233814), appliedOpTime: { ts: Timestamp(1792597233, 3), t: 1 }, durableOpTime: { ts: Timestamp(0, 0), t: -1 }, writtenOpTime: { ts: Timestamp(1792597233, 3), t: 1 }, lastAppliedWallTime: new Date(1792597233814), lastDurableWallTime: new Date(0), lastWrittenWallTime: new Date(1792597233814) }, members: [ { _id: 0, name: \"localhost:27117\", health: 0.0, state: 8, stateStr: \"(not reachable/healthy)\", uptime: 0, optime: { ts: Timestamp(0, 0), t: -1 }, optimeDurable: { ts: Timestamp(0, 0), t: -1 }, optimeWritten: { ts: Timestamp(0, 0), t: -1 }, optimeDate: new Date(0), optimeDurableDate: new Date(0), optimeWrittenDate: new Date(0), lastAppliedWallTime: new Date(1792597232785), lastDurableWallTime: new Date(1792597232785), lastWrittenWallTime: new Date(1792597232785), lastHeartbeat: new Date(1792597241249), lastHeartbeatRecv: new Date(1792597233185), pingMs: 0, lastHeartbeatMessage: \"Error connecting to localhost:27117 (127.0.0.1:27117) :: caused by :: onInvoke :: caused by :: No se puede establecer una conexi�n ya que el equipo de...\", syncSourceHost: \"\", syncSourceId: -1, infoMessage: \"\", configVersion: 1, configTerm: 1 }, { _id: 1, name: \"localhost:27118\", health: 1.0, state: 2, stateStr: \"SECONDARY\", uptime: 89, optime: { ts: Timestamp(1792597233, 3), t: 1 }, optimeDurable: { ts: Timestamp(1792597233, 3), t: 1 }, optimeWritten: { ts: Timestamp(1792597233, 3), t: 1 }, optimeDate: new Date(1792597233000), optimeDurableDate: new Date(1792597233000), optimeWrittenDate: new Date(1792597233000), lastAppliedWallTime: new Date(1792597233814), lastDurableWallTime: new Date(1792597233814), lastWrittenWallTime: new Date(1792597233814), lastHeartbeat: new Date(1792597243174), lastHeartbeatRecv: new Date(1792597244489), pingMs: 0, lastHeartbeatMessage: \"\", syncSourceHost: \"\", syncSourceId: -1, infoMessage: \"\", configVersion: 1, configTerm: 1 }, { _id: 2, name: \"localhost:27119\", health: 1.0, state: 7, stateStr: \"ARBITER\", uptime: 0, syncSourceHost: \"\", syncSourceId: -1, infoMessage: \"\", configVersion: 1, configTerm: 1, self: true, lastHeartbeatMessage: \"\" } ] }"
+                       }
+    },
+    {
+        "port":  27119,
+        "time":  "2026-10-21T12:40:44.790-03:00",
+        "id":  23980,
+        "message":  "Responding to vote request",
+        "attributes":  {
+                           "request":  "{ replSetRequestVotes: 1, setName: \"riegarRS\", dryRun: false, term: 2, candidateIndex: 1, configVersion: 1, configTerm: 1, lastWrittenOpTime: { ts: Timestamp(1792597233, 3), t: 1 }, lastAppliedOpTime: { ts: Timestamp(1792597233, 3), t: 1 } }",
+                           "response":  "{ term: 2, voteGranted: true, reason: \"\" }",
+                           "replicaSetStatus":  "Current replSetGetStatus output: { set: \"riegarRS\", date: new Date(1792597244790), myState: 7, term: 2, syncSourceHost: \"\", syncSourceId: -1, heartbeatIntervalMillis: 2000, majorityVoteCount: 2, writeMajorityCount: 2, votingMembersCount: 3, writableVotingMembersCount: 2, optimes: { lastCommittedOpTime: { ts: Timestamp(1792597233, 3), t: 1 }, lastCommittedWallTime: new Date(1792597233814), appliedOpTime: { ts: Timestamp(1792597233, 3), t: 1 }, durableOpTime: { ts: Timestamp(0, 0), t: -1 }, writtenOpTime: { ts: Timestamp(1792597233, 3), t: 1 }, lastAppliedWallTime: new Date(1792597233814), lastDurableWallTime: new Date(0), lastWrittenWallTime: new Date(1792597233814) }, members: [ { _id: 0, name: \"localhost:27117\", health: 0.0, state: 8, stateStr: \"(not reachable/healthy)\", uptime: 0, optime: { ts: Timestamp(0, 0), t: -1 }, optimeDurable: { ts: Timestamp(0, 0), t: -1 }, optimeWritten: { ts: Timestamp(0, 0), t: -1 }, optimeDate: new Date(0), optimeDurableDate: new Date(0), optimeWrittenDate: new Date(0), lastAppliedWallTime: new Date(1792597232785), lastDurableWallTime: new Date(1792597232785), lastWrittenWallTime: new Date(1792597232785), lastHeartbeat: new Date(1792597241249), lastHeartbeatRecv: new Date(1792597233185), pingMs: 0, lastHeartbeatMessage: \"Error connecting to localhost:27117 (127.0.0.1:27117) :: caused by :: onInvoke :: caused by :: No se puede establecer una conexi�n ya que el equipo de...\", syncSourceHost: \"\", syncSourceId: -1, infoMessage: \"\", configVersion: 1, configTerm: 1 }, { _id: 1, name: \"localhost:27118\", health: 1.0, state: 2, stateStr: \"SECONDARY\", uptime: 89, optime: { ts: Timestamp(1792597233, 3), t: 1 }, optimeDurable: { ts: Timestamp(1792597233, 3), t: 1 }, optimeWritten: { ts: Timestamp(1792597233, 3), t: 1 }, optimeDate: new Date(1792597233000), optimeDurableDate: new Date(1792597233000), optimeWrittenDate: new Date(1792597233000), lastAppliedWallTime: new Date(1792597233814), lastDurableWallTime: new Date(1792597233814), lastWrittenWallTime: new Date(1792597233814), lastHeartbeat: new Date(1792597243174), lastHeartbeatRecv: new Date(1792597244489), pingMs: 0, lastHeartbeatMessage: \"\", syncSourceHost: \"\", syncSourceId: -1, infoMessage: \"\", configVersion: 1, configTerm: 1 }, { _id: 2, name: \"localhost:27119\", health: 1.0, state: 7, stateStr: \"ARBITER\", uptime: 0, syncSourceHost: \"\", syncSourceId: -1, infoMessage: \"\", configVersion: 1, configTerm: 1, self: true, lastHeartbeatMessage: \"\" } ] }"
+                       }
+    }
+]

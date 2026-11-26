@@ -1,0 +1,156 @@
+[
+  {
+    "time": "2026-10-21T15:40:34.264Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": "localhost:27117",
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:35.270Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": "localhost:27117",
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:36.285Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": "localhost:27117",
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:37.287Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": "localhost:27117",
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:38.289Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": "localhost:27117",
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:39.306Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": "localhost:27117",
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:40.322Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": null,
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:41.327Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": null,
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:42.341Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": null,
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:43.344Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": null,
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:44.349Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": null,
+    "electionId": null,
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:45.352Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": "localhost:27118",
+    "electionId": "7fffffff0000000000000002",
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:46.353Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "SECONDARY",
+    "primary": "localhost:27118",
+    "electionId": "7fffffff0000000000000002",
+    "arbiters": [
+      "localhost:27119"
+    ]
+  },
+  {
+    "time": "2026-10-21T15:40:47.356Z",
+    "set": "riegarRS",
+    "candidate": "localhost:27118",
+    "state": "PRIMARY",
+    "primary": "localhost:27118",
+    "electionId": "7fffffff0000000000000002",
+    "arbiters": [
+      "localhost:27119"
+    ]
+  }
+]

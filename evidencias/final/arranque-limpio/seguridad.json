@@ -1,0 +1,67 @@
+{
+  "time": "2026-10-21T15:41:33.377Z",
+  "results": [
+    {
+      "test": "lectura_anonima_27117",
+      "code": 13,
+      "passed": true
+    },
+    {
+      "test": "escritura_anonima_27117",
+      "code": 13,
+      "passed": true
+    },
+    {
+      "test": "lectura_anonima_27118",
+      "code": 13,
+      "passed": true
+    },
+    {
+      "test": "escritura_anonima_27118",
+      "code": 13,
+      "passed": true
+    },
+    {
+      "test": "aplicacion_lectura_escritura_riegar_db",
+      "passed": true
+    },
+    {
+      "test": "aplicacion_lectura_admin",
+      "code": 13,
+      "passed": true
+    },
+    {
+      "test": "aplicacion_escritura_otra_base",
+      "code": 13,
+      "passed": true
+    },
+    {
+      "test": "aplicacion_administracion_usuarios",
+      "code": 13,
+      "passed": true
+    },
+    {
+      "test": "rol_exclusivo_readWrite_riegar_db",
+      "roles": [
+        {
+          "role": "readWrite",
+          "db": "riegar_db"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "test": "contrasena_incorrecta_rechazada",
+      "code": 18,
+      "passed": true
+    },
+    {
+      "test": "configuracion_efectiva_27117",
+      "passed": true
+    },
+    {
+      "test": "configuracion_efectiva_27118",
+      "passed": true
+    }
+  ]
+}

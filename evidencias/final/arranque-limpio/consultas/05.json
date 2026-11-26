@@ -1,0 +1,83 @@
+{
+  "paso": 5,
+  "run": "6ad8dce4e1395aa5a2d63f23",
+  "replicaSet": "riegarRS",
+  "base": "riegar_db",
+  "usuario": "riegar_app",
+  "titulo": "Arreglos: caudal y presion en el mismo calculo",
+  "mql": "db.fincas.find({calculos_hidraulicos:{$elemMatch:{caudal_l_min:{$gt:300},presion_bar:{$gte:2.5}}}}, {_id:0,finca_id:1,calculos_hidraulicos:1}).sort({finca_id:1})",
+  "cantidad": 6,
+  "documentos": [
+    {
+      "finca_id": "FIN001",
+      "calculos_hidraulicos": [
+        {
+          "sector": "Norte",
+          "caudal_l_min": 320,
+          "presion_bar": 2.5
+        }
+      ]
+    },
+    {
+      "finca_id": "FIN002",
+      "calculos_hidraulicos": [
+        {
+          "sector": "Este",
+          "caudal_l_min": 410,
+          "presion_bar": 2.8
+        }
+      ]
+    },
+    {
+      "finca_id": "FIN005",
+      "calculos_hidraulicos": [
+        {
+          "sector": "Norte",
+          "caudal_l_min": 450,
+          "presion_bar": 3.1
+        },
+        {
+          "sector": "Sur",
+          "caudal_l_min": 380,
+          "presion_bar": 2.7
+        }
+      ]
+    },
+    {
+      "finca_id": "FIN006",
+      "calculos_hidraulicos": [
+        {
+          "sector": "Central",
+          "caudal_l_min": 350,
+          "presion_bar": 2.6
+        }
+      ]
+    },
+    {
+      "finca_id": "FIN008",
+      "calculos_hidraulicos": [
+        {
+          "sector": "Norte",
+          "caudal_l_min": 390,
+          "presion_bar": 2.9
+        }
+      ]
+    },
+    {
+      "finca_id": "FIN010",
+      "calculos_hidraulicos": [
+        {
+          "sector": "Norte",
+          "caudal_l_min": 520,
+          "presion_bar": 3.3
+        },
+        {
+          "sector": "Sur",
+          "caudal_l_min": 470,
+          "presion_bar": 3
+        }
+      ]
+    }
+  ],
+  "resultado": "PASS"
+}

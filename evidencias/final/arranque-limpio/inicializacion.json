@@ -1,0 +1,91 @@
+{
+  "time": "2026-10-21T15:40:30.143Z",
+  "set": "riegarRS",
+  "term": 1,
+  "members": [
+    {
+      "name": "localhost:27117",
+      "state": "PRIMARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27118",
+      "state": "SECONDARY",
+      "health": 1
+    },
+    {
+      "name": "localhost:27119",
+      "state": "ARBITER",
+      "health": 1
+    }
+  ],
+  "election": {
+    "lastElectionReason": "electionTimeout",
+    "lastElectionDate": "2026-10-21T15:39:25.134Z",
+    "electionTerm": {
+      "high": 0,
+      "low": 1,
+      "unsigned": false
+    },
+    "lastCommittedOpTimeAtElection": {
+      "ts": {
+        "$timestamp": "7699146151332675585"
+      },
+      "t": {
+        "high": -1,
+        "low": -1,
+        "unsigned": false
+      }
+    },
+    "lastSeenWrittenOpTimeAtElection": {
+      "ts": {
+        "$timestamp": "7699146151332675585"
+      },
+      "t": {
+        "high": -1,
+        "low": -1,
+        "unsigned": false
+      }
+    },
+    "lastSeenOpTimeAtElection": {
+      "ts": {
+        "$timestamp": "7699146151332675585"
+      },
+      "t": {
+        "high": -1,
+        "low": -1,
+        "unsigned": false
+      }
+    },
+    "numVotesNeeded": 2,
+    "priorityAtElection": 1,
+    "electionTimeoutMillis": {
+      "high": 0,
+      "low": 10000,
+      "unsigned": false
+    },
+    "numCatchUpOps": {
+      "high": 0,
+      "low": 0,
+      "unsigned": false
+    },
+    "newTermStartDate": "2026-10-21T15:39:25.184Z",
+    "wMajorityWriteAvailabilityDate": "2026-10-21T15:39:25.677Z"
+  },
+  "fincas": 10,
+  "usuarios": 10,
+  "riegos": 10,
+  "semillasRiegos": 10,
+  "roles": [
+    {
+      "user": "riegar_admin",
+      "db": "admin",
+      "role": "root"
+    },
+    {
+      "user": "riegar_app",
+      "db": "riegar_db",
+      "role": "readWrite"
+    }
+  ]
+}

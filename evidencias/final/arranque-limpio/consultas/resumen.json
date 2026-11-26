@@ -1,0 +1,10 @@
+{
+  "run": "6ad8dce4e1395aa5a2d63f23",
+  "resultado": "PASS",
+  "consultasAprobadas": 8,
+  "base": {
+    "fincas": 10,
+    "usuarios": 10
+  },
+  "temporalEliminado": true
+}

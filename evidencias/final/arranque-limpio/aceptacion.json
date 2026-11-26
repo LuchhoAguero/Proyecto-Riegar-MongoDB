@@ -1,0 +1,14 @@
+{
+  "resultado": "PASS",
+  "origen": "Mongosh externo sobre copia limpia, sin capturas de Compass",
+  "runConsultas": "6ad8dce4e1395aa5a2d63f23",
+  "documentosIniciales": {
+    "fincas": 10,
+    "usuarios": 10,
+    "riegos": 10
+  },
+  "semillasConFechaBson": 10,
+  "referenciasValidas": true,
+  "consultasAprobadas": 8,
+  "documentosOriginalesIntactos": true
+}

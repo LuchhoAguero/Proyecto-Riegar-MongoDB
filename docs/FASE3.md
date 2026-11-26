@@ -72,6 +72,12 @@ semillas faltantes. No reinicia ni sobrescribe las fincas existentes. `Detener`
 solo detiene PIDs cuya ruta ejecutable y configuracion coinciden con los procesos
 guardados del laboratorio. No elimina datos ni detiene el servicio de 27017.
 
+La version integrada para el final carga `fincas.json`, `usuarios.json` y
+`riegos.json` con la cuenta de aplicacion. Hay diez eventos historicos con IDs
+estables; sus fechas ISO se convierten a fechas BSON. El sembrado no incrementa
+contadores existentes y no duplica eventos al reiniciar. Los totales de las
+capturas antiguas corresponden a la version anterior sin estas diez semillas.
+
 Reejecutar pruebas genera nuevas operaciones de laboratorio y reemplaza los
 archivos de evidencia de la ultima ejecucion. Cada prueba de transaccion exitosa
 incrementa el contador una vez; no es una herramienta de restauracion del dataset.

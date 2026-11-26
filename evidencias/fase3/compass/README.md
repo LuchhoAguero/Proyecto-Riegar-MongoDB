@@ -124,6 +124,11 @@ La lectura del secundario fue externa y se etiqueta explícitamente como
 
 ## Alcance
 
+Esta corrida se conserva como evidencia historica anterior a la incorporacion
+del sembrado de diez riegos. Sus contadores y totales describen esa ejecucion;
+una copia actual comienza con diez eventos historicos. Se verifica el incremento
+relativo y la ausencia de cambios ante rollback, no un total fijo entre corridas.
+
 Se demuestra tolerancia a la caída de un proceso, no a la pérdida del equipo.
 El árbitro no confirma almacenamiento; la continuidad durante la caída utiliza
 w:1 y no promete la durabilidad de una mayoría. No se declara inmunidad absoluta,

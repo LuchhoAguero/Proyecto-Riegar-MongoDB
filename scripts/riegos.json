@@ -1,0 +1,12 @@
+[
+  { "_id": "RIEGO_SEMILLA_001", "finca_id": "FIN001", "fecha": "2026-01-05T08:00:00Z", "duracion_minutos": 30, "origen": "semilla-historica" },
+  { "_id": "RIEGO_SEMILLA_002", "finca_id": "FIN002", "fecha": "2026-01-05T09:00:00Z", "duracion_minutos": 45, "origen": "semilla-historica" },
+  { "_id": "RIEGO_SEMILLA_003", "finca_id": "FIN003", "fecha": "2026-01-06T08:00:00Z", "duracion_minutos": 25, "origen": "semilla-historica" },
+  { "_id": "RIEGO_SEMILLA_004", "finca_id": "FIN004", "fecha": "2026-01-06T09:00:00Z", "duracion_minutos": 35, "origen": "semilla-historica" },
+  { "_id": "RIEGO_SEMILLA_005", "finca_id": "FIN005", "fecha": "2026-01-07T08:00:00Z", "duracion_minutos": 50, "origen": "semilla-historica" },
+  { "_id": "RIEGO_SEMILLA_006", "finca_id": "FIN006", "fecha": "2026-01-07T09:00:00Z", "duracion_minutos": 40, "origen": "semilla-historica" },
+  { "_id": "RIEGO_SEMILLA_007", "finca_id": "FIN007", "fecha": "2026-01-08T08:00:00Z", "duracion_minutos": 20, "origen": "semilla-historica" },
+  { "_id": "RIEGO_SEMILLA_008", "finca_id": "FIN008", "fecha": "2026-01-08T09:00:00Z", "duracion_minutos": 55, "origen": "semilla-historica" },
+  { "_id": "RIEGO_SEMILLA_009", "finca_id": "FIN009", "fecha": "2026-01-09T08:00:00Z", "duracion_minutos": 30, "origen": "semilla-historica" },
+  { "_id": "RIEGO_SEMILLA_010", "finca_id": "FIN010", "fecha": "2026-01-09T09:00:00Z", "duracion_minutos": 45, "origen": "semilla-historica" }
+]

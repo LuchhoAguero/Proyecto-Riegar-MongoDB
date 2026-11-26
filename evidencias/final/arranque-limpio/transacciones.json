@@ -1,0 +1,27 @@
+{
+  "time": "2026-10-21T15:41:32.826Z",
+  "results": [
+    {
+      "scenario": "exito",
+      "operation": "6ad8dd2ca6377360cd428014",
+      "outcome": "commitTransaction",
+      "counterBefore": 14,
+      "counterAfter": 15,
+      "recordsBefore": 10,
+      "recordsAfter": 11,
+      "documentUnchanged": false,
+      "passed": true
+    },
+    {
+      "scenario": "fallo_provocado",
+      "operation": "6ad8dd2ca6377360cd428015",
+      "outcome": "abortTransaction",
+      "counterBefore": 15,
+      "counterAfter": 15,
+      "recordsBefore": 11,
+      "recordsAfter": 11,
+      "documentUnchanged": true,
+      "passed": true
+    }
+  ]
+}

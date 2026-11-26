@@ -101,6 +101,12 @@ Ejemplo ilustrativo compatible con el script externo de transacciones:
 [transacciones.js](../scripts/fase3/transacciones.js). `fecha` se almacena como
 fecha BSON mediante `new Date()`; aquí se representa con JSON extendido. El
 ejemplo no constituye una evidencia de ejecución ni un nuevo archivo de sembrado.
+El sembrado [riegos.json](../scripts/riegos.json) aporta diez eventos históricos
+con IDs estables `RIEGO_SEMILLA_001` a `RIEGO_SEMILLA_010`. El inicializador
+convierte las fechas ISO del JSON a fechas BSON e inserta solo los IDs faltantes.
+No incrementa los contadores al cargar historia: los valores iniciales de las
+fincas ya representan contadores históricos independientes de este subconjunto.
+Los eventos nuevos de la transacción sí incrementan el contador al insertarse.
 Los campos auxiliares del evento pueden variar entre la demostración externa
 y la de Compass; el vínculo común es `finca_id`.
 

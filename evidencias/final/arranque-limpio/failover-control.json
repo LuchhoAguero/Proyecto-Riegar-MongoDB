@@ -1,0 +1,7 @@
+{
+    "originalPrimary":  "localhost:27117",
+    "restartedAt":  "2026-10-21T15:40:52.3846327Z",
+    "killedPid":  31240,
+    "killedAt":  "2026-10-21T15:40:33.9153272Z",
+    "newPrimary":  "localhost:27118"
+}

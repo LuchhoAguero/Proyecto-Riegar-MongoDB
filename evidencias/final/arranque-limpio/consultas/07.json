@@ -1,0 +1,35 @@
+{
+  "paso": 7,
+  "run": "6ad8dce4e1395aa5a2d63f23",
+  "replicaSet": "riegarRS",
+  "base": "riegar_db",
+  "usuario": "riegar_app",
+  "titulo": "$inc: incrementar contador de prueba",
+  "mql": "db.fincas.updateOne({\"finca_id\":\"FINAL_PRUEBA_6ad8dce4e1395aa5a2d63f23\",\"registro_prueba\":true,\"corrida_final\":\"6ad8dce4e1395aa5a2d63f23\"}, {$inc:{cantidad_riegos:1}})",
+  "antes": {
+    "finca_id": "FINAL_PRUEBA_6ad8dce4e1395aa5a2d63f23",
+    "nombre_finca": "Finca temporal de demostracion",
+    "registro_prueba": true,
+    "corrida_final": "6ad8dce4e1395aa5a2d63f23",
+    "estado": "mantenimiento",
+    "cantidad_riegos": 0,
+    "revision_final": true
+  },
+  "operacion": {
+    "acknowledged": true,
+    "insertedId": null,
+    "matchedCount": 1,
+    "modifiedCount": 1,
+    "upsertedCount": 0
+  },
+  "despues": {
+    "finca_id": "FINAL_PRUEBA_6ad8dce4e1395aa5a2d63f23",
+    "nombre_finca": "Finca temporal de demostracion",
+    "registro_prueba": true,
+    "corrida_final": "6ad8dce4e1395aa5a2d63f23",
+    "estado": "mantenimiento",
+    "cantidad_riegos": 1,
+    "revision_final": true
+  },
+  "resultado": "PASS"
+}
